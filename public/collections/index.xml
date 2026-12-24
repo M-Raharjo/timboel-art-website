@@ -6,15 +6,8 @@
     <description>Recent content in Collections on Timboel</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 07 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 01 Jan 0001 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/collections/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title></title>
-      <link>http://localhost:1313/collections/human/</link>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/human/</guid>
-      <description>&lt;h1 id=&#34;human-collection&#34;&gt;Human Collection&lt;/h1&gt;&#xA;&lt;p&gt;Humans has always been some of the popular subject in art. Here we explore some of the collection in Timboel that explore this rich and yet intriguing subject.&lt;/p&gt;</description>
-    </item>
     <item>
       <title>Abstract</title>
       <link>http://localhost:1313/collections/abstract/</link>
@@ -23,17 +16,24 @@
       <description></description>
     </item>
     <item>
-      <title>Angel</title>
-      <link>http://localhost:1313/collections/angel/</link>
+      <title>AccentVase</title>
+      <link>http://localhost:1313/collections/accentvase/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/angel/</guid>
+      <guid>http://localhost:1313/collections/accentvase/</guid>
       <description></description>
     </item>
     <item>
-      <title>Animal</title>
-      <link>http://localhost:1313/collections/animal/</link>
+      <title>ArtisticFinish</title>
+      <link>http://localhost:1313/collections/artisticfinish/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/animal/</guid>
+      <guid>http://localhost:1313/collections/artisticfinish/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ArtisticLettering</title>
+      <link>http://localhost:1313/collections/artisticlettering/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/artisticlettering/</guid>
       <description></description>
     </item>
     <item>
@@ -51,38 +51,38 @@
       <description></description>
     </item>
     <item>
-      <title>Bird</title>
-      <link>http://localhost:1313/collections/bird/</link>
+      <title>CartoonArt</title>
+      <link>http://localhost:1313/collections/cartoonart/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/bird/</guid>
+      <guid>http://localhost:1313/collections/cartoonart/</guid>
       <description></description>
     </item>
     <item>
-      <title>Bull</title>
-      <link>http://localhost:1313/collections/bull/</link>
+      <title>ClassicColour</title>
+      <link>http://localhost:1313/collections/classiccolour/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/bull/</guid>
+      <guid>http://localhost:1313/collections/classiccolour/</guid>
       <description></description>
     </item>
     <item>
-      <title>Chess</title>
-      <link>http://localhost:1313/collections/chess/</link>
+      <title>ContrastColour</title>
+      <link>http://localhost:1313/collections/contrastcolour/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/chess/</guid>
+      <guid>http://localhost:1313/collections/contrastcolour/</guid>
       <description></description>
     </item>
     <item>
-      <title>Deer</title>
-      <link>http://localhost:1313/collections/deer/</link>
+      <title>Decoration</title>
+      <link>http://localhost:1313/collections/decoration/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/deer/</guid>
+      <guid>http://localhost:1313/collections/decoration/</guid>
       <description></description>
     </item>
     <item>
-      <title>Dog</title>
-      <link>http://localhost:1313/collections/dog/</link>
+      <title>DualTone</title>
+      <link>http://localhost:1313/collections/dualtone/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/dog/</guid>
+      <guid>http://localhost:1313/collections/dualtone/</guid>
       <description></description>
     </item>
     <item>
@@ -93,17 +93,31 @@
       <description></description>
     </item>
     <item>
-      <title>Eagle</title>
-      <link>http://localhost:1313/collections/eagle/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/eagle/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Elephant</title>
       <link>http://localhost:1313/collections/elephant/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/collections/elephant/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Floor Vase</title>
+      <link>http://localhost:1313/collections/floor-vase/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/floor-vase/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Furniture</title>
+      <link>http://localhost:1313/collections/furniture/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/furniture/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>GardenEnchantment</title>
+      <link>http://localhost:1313/collections/gardenenchantment/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/gardenenchantment/</guid>
       <description></description>
     </item>
     <item>
@@ -114,66 +128,136 @@
       <description></description>
     </item>
     <item>
-      <title>Gymnastic</title>
-      <link>http://localhost:1313/collections/gymnastic/</link>
+      <title>Goat</title>
+      <link>http://localhost:1313/collections/goat/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/gymnastic/</guid>
+      <guid>http://localhost:1313/collections/goat/</guid>
       <description></description>
     </item>
     <item>
-      <title>Hanging</title>
-      <link>http://localhost:1313/collections/hanging/</link>
+      <title>GradientColour</title>
+      <link>http://localhost:1313/collections/gradientcolour/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/hanging/</guid>
+      <guid>http://localhost:1313/collections/gradientcolour/</guid>
       <description></description>
     </item>
     <item>
-      <title>Horse</title>
-      <link>http://localhost:1313/collections/horse/</link>
+      <title>GridPattern</title>
+      <link>http://localhost:1313/collections/gridpattern/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/horse/</guid>
+      <guid>http://localhost:1313/collections/gridpattern/</guid>
       <description></description>
     </item>
     <item>
-      <title>Kuda</title>
-      <link>http://localhost:1313/collections/kuda/</link>
+      <title>Monumental</title>
+      <link>http://localhost:1313/collections/monumental/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/kuda/</guid>
+      <guid>http://localhost:1313/collections/monumental/</guid>
       <description></description>
     </item>
     <item>
-      <title>Lion</title>
-      <link>http://localhost:1313/collections/lion/</link>
+      <title>Mountaineering</title>
+      <link>http://localhost:1313/collections/mountaineering/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/lion/</guid>
+      <guid>http://localhost:1313/collections/mountaineering/</guid>
       <description></description>
     </item>
     <item>
-      <title>Onlinestore</title>
-      <link>http://localhost:1313/collections/onlinestore/</link>
+      <title>Multicolored</title>
+      <link>http://localhost:1313/collections/multicolored/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/onlinestore/</guid>
+      <guid>http://localhost:1313/collections/multicolored/</guid>
       <description></description>
     </item>
     <item>
-      <title>Pool Side</title>
-      <link>http://localhost:1313/collections/pool-side/</link>
+      <title>MythicalFigure</title>
+      <link>http://localhost:1313/collections/mythicalfigure/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/pool-side/</guid>
+      <guid>http://localhost:1313/collections/mythicalfigure/</guid>
       <description></description>
     </item>
     <item>
-      <title>Rhino</title>
-      <link>http://localhost:1313/collections/rhino/</link>
+      <title>NaturalForms</title>
+      <link>http://localhost:1313/collections/naturalforms/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/rhino/</guid>
+      <guid>http://localhost:1313/collections/naturalforms/</guid>
       <description></description>
     </item>
     <item>
-      <title>Swimming</title>
-      <link>http://localhost:1313/collections/swimming/</link>
+      <title>NaturalHarmony</title>
+      <link>http://localhost:1313/collections/naturalharmony/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/collections/swimming/</guid>
+      <guid>http://localhost:1313/collections/naturalharmony/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Painting</title>
+      <link>http://localhost:1313/collections/painting/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/painting/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PaintingMotif</title>
+      <link>http://localhost:1313/collections/paintingmotif/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/paintingmotif/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PopArt</title>
+      <link>http://localhost:1313/collections/popart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/popart/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>RefinedColour</title>
+      <link>http://localhost:1313/collections/refinedcolour/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/refinedcolour/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Relief</title>
+      <link>http://localhost:1313/collections/relief/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/relief/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rustic</title>
+      <link>http://localhost:1313/collections/rustic/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/rustic/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>SignatureColour</title>
+      <link>http://localhost:1313/collections/signaturecolour/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/signaturecolour/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Static</title>
+      <link>http://localhost:1313/collections/static/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/static/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tabletop Sculpture</title>
+      <link>http://localhost:1313/collections/tabletop-sculpture/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/tabletop-sculpture/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>TextureMotif</title>
+      <link>http://localhost:1313/collections/texturemotif/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/collections/texturemotif/</guid>
       <description></description>
     </item>
     <item>

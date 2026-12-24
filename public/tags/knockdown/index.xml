@@ -8,13 +8,6 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/knockdown/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Cobaltre - XJ - Natural Black Silver TP - Wood Base</title>
-      <link>http://localhost:1313/products/sc-a8ea83f4-nbs.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/sc-a8ea83f4-nbs.md/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Eagle Span - XJ - Natural Silver</title>
       <link>http://localhost:1313/products/elw-7ef921df-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -36,10 +29,17 @@
       <description></description>
     </item>
     <item>
-      <title>Kalpataru Peak Stag - SJ - Black Silver TP - Alu Base</title>
-      <link>http://localhost:1313/products/kps-e08c47c2-bst.md/</link>
+      <title>Kehidupan Dalam Lengkung - T - Silver ST</title>
+      <link>http://localhost:1313/products/kdl-fdcf003d-s.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/kps-e08c47c2-bst.md/</guid>
+      <guid>http://localhost:1313/products/kdl-fdcf003d-s.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mini Pouncing Panther - Natural Black Silver TP</title>
+      <link>http://localhost:1313/products/mpp-3b359cdb-nbs.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/mpp-3b359cdb-nbs.md/</guid>
       <description></description>
     </item>
     <item>
@@ -50,59 +50,52 @@
       <description></description>
     </item>
     <item>
-      <title>Peak Stag - L - Black Silver TP - Alu Base</title>
-      <link>http://localhost:1313/products/mps-b3585856-bst.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/mps-b3585856-bst.md/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Peak Stag - L - Natural Black Silver TP - Wood Base</title>
+      <title>Peak Stag - L - Natural Black Silver TP</title>
       <link>http://localhost:1313/products/mps-819cfa2e-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/mps-819cfa2e-bst.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Pouncing Panther - M - Natural Black Silver TP</title>
-      <link>http://localhost:1313/products/ppm-2fbef9cd-bst.md/</link>
+      <title>Peak Stag - T - Natural Black Silver TP</title>
+      <link>http://localhost:1313/products/psb-wdbnstag-nbs.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/ppm-2fbef9cd-bst.md/</guid>
+      <guid>http://localhost:1313/products/psb-wdbnstag-nbs.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Pouncing Panther - M - Natural Black Silver TP</title>
+      <title>Peak Stag - XT - Silver ST - Alu Base</title>
+      <link>http://localhost:1313/products/sps-083ea7b7-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sps-083ea7b7-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pouncing Panther - L - Natural Black Silver TP</title>
       <link>http://localhost:1313/products/ppw-877258ba-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/ppw-877258ba-bst.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Pouncing Panther - M - Natural Gold Glossy - Wood Base</title>
+      <title>Pouncing Panther - L - Natural Gold Glossy</title>
       <link>http://localhost:1313/products/pps-9f362f38-gg.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/pps-9f362f38-gg.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Pouncing Panther - M - Natural Silver Stainless - Wood Base</title>
+      <title>Pouncing Panther - L - Natural Silver Stainless</title>
       <link>http://localhost:1313/products/pps-d1388a01-nss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/pps-d1388a01-nss.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Pouncing Panther - S - Natural Black Silver TP - Wood Base</title>
-      <link>http://localhost:1313/products/mpp-3b359cdb-nbs.md/</link>
+      <title>Rusa Jantan - XT - Natural Silver</title>
+      <link>http://localhost:1313/products/rjk-4023e11d-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/mpp-3b359cdb-nbs.md/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Silver Peak Stag - SJ - Silver ST - Alu Base</title>
-      <link>http://localhost:1313/products/sps-083ea7b7-ss.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/sps-083ea7b7-ss.md/</guid>
+      <guid>http://localhost:1313/products/rjk-4023e11d-ns.md/</guid>
       <description></description>
     </item>
     <item>

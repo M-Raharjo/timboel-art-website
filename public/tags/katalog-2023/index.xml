@@ -8,6 +8,27 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/katalog-2023/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ballet Single - J - Silver ST</title>
+      <link>http://localhost:1313/products/sbs-a1d31273-s.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sbs-a1d31273-s.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Biola Woman - T - Black Silver TP</title>
+      <link>http://localhost:1313/products/abw-96faf586-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/abw-96faf586-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Bull Spanish Colossal - XJ - Silver ST</title>
+      <link>http://localhost:1313/products/bsc-5e7ad1db-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/bsc-5e7ad1db-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Circling Enigma - XT - Black Silver TP</title>
       <link>http://localhost:1313/products/ce-4e96b83f-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -15,10 +36,59 @@
       <description></description>
     </item>
     <item>
-      <title>Dynamic Equilibrium - XJ - Black Silver TP</title>
+      <title>Cubism Walking Lion - XT - Black Silver TP</title>
+      <link>http://localhost:1313/products/wlc-a5348381-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wlc-a5348381-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Dynamic Equilibrium - SJ - Black Silver TP</title>
       <link>http://localhost:1313/products/de-7ccce140-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/de-7ccce140-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gorilla Giant Statue - XJ - Silver ST</title>
+      <link>http://localhost:1313/products/ggs-3aefe9db-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ggs-3aefe9db-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kehidupan Dalam Lengkung - T - Silver ST</title>
+      <link>http://localhost:1313/products/kdl-fdcf003d-s.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/kdl-fdcf003d-s.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Life And Hope - L - Silver ST</title>
+      <link>http://localhost:1313/products/lah-9ea24aea-s.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/lah-9ea24aea-s.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lion Monumental Sculpture - XT - Silver ST</title>
+      <link>http://localhost:1313/products/lms-19e4b457-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/lms-19e4b457-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mustang Frame - XJ - Black Silver TP</title>
+      <link>http://localhost:1313/products/ami-e357873c-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ami-e357873c-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rice Doll - J - Natural Black Silver TP</title>
+      <link>http://localhost:1313/products/wrd-6863e05b-nbs.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wrd-6863e05b-nbs.md/</guid>
       <description></description>
     </item>
     <item>
@@ -29,10 +99,17 @@
       <description></description>
     </item>
     <item>
-      <title>Sculptural Rhytm - XT - Black Silver TP</title>
+      <title>Sculptural Rhytm - XT - Black Silver TP - Rope</title>
       <link>http://localhost:1313/products/sr-0028bf47-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/sr-0028bf47-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sitting Lion - J - Natural Silver</title>
+      <link>http://localhost:1313/products/wsl-2698c7e5-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wsl-2698c7e5-ns.md/</guid>
       <description></description>
     </item>
     <item>
@@ -50,14 +127,21 @@
       <description></description>
     </item>
     <item>
-      <title>Stonden Line - XT - Black Silver TP</title>
-      <link>http://localhost:1313/products/asl-6af74b2f-bst.md/</link>
+      <title>Streched Out Line - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/aso-5f7d2b1f-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/asl-6af74b2f-bst.md/</guid>
+      <guid>http://localhost:1313/products/aso-5f7d2b1f-bst.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Walking Horse - XJ - Natural Black Silver TP</title>
+      <title>Swim Swallow - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/ssh-51e1680a-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ssh-51e1680a-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Walking Horse - J - Natural Black Silver TP</title>
       <link>http://localhost:1313/products/nwh-a7ff7c9e-nbs.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/nwh-a7ff7c9e-nbs.md/</guid>

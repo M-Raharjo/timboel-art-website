@@ -8,7 +8,28 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/created-2025/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Swimming Hover - M - Silver ST</title>
+      <title>Gentle Giant - T - Silver ST</title>
+      <link>http://localhost:1313/products/ggs-da94b090-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ggs-da94b090-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Geometric Pattern - S - White Wash Terracotta</title>
+      <link>http://localhost:1313/products/gps-1fa2c0a7-wwt.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gps-1fa2c0a7-wwt.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pouncing Panther - L - Silver ST</title>
+      <link>http://localhost:1313/products/pps-7bca853b-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pps-7bca853b-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Swimming Hover Wire - Silver ST</title>
       <link>http://localhost:1313/products/ssh-baf64544-ss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/ssh-baf64544-ss.md/</guid>

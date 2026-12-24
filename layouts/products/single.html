@@ -81,6 +81,17 @@
       </p>
     {{ end }}
     </div>
+    <div>{{ with .Params.benang_merah }}
+      <p><strong>Benang Merah:</strong>
+      {{ range $i, $name := . }}
+        {{- if $i }}, {{ end -}}
+        <a href="{{ (printf "benang-merah/%s/" ($name | urlize)) | relURL }}">
+          {{ $name }}
+        </a>
+      {{ end }}
+      </p>
+    {{ end }}
+    </div>
   </section>
 
   <hr>

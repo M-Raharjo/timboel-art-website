@@ -1,6 +1,8 @@
 {{ define "main" }}
 <main>
 
+  {{/* This is one term page: /collections/<term>/. `.Pages` is populated by
+       Hugo from every page whose `collections` parameter contains this term. */}}
   <h1 style="text-align:center; padding:0 2rem;">{{ .Title }}</h1>
 
   {{ with .Content }}
@@ -13,6 +15,8 @@
     <section class="grid">
       {{ range sort .Pages "Title" }}
 
+        {{/* Products and editorial pages can share a collection taxonomy, but
+             they use different card layouts. */}}
         {{ if eq .Section "products" }}
           {{ partial "product-card.html" . }}
         {{ else }}

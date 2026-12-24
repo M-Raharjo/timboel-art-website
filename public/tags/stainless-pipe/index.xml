@@ -8,6 +8,20 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/stainless-pipe/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Bull Spanish Colossal - XJ - Silver ST</title>
+      <link>http://localhost:1313/products/bsc-5e7ad1db-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/bsc-5e7ad1db-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gorilla Giant Statue - XJ - Silver ST</title>
+      <link>http://localhost:1313/products/ggs-3aefe9db-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ggs-3aefe9db-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Horned Colossus - J - Silver ST</title>
       <link>http://localhost:1313/products/hc-25313540-ss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -22,7 +36,14 @@
       <description></description>
     </item>
     <item>
-      <title>Life And Hope - SJ - Silver ST</title>
+      <title>Kehidupan Dalam Lengkung - T - Silver ST</title>
+      <link>http://localhost:1313/products/kdl-fdcf003d-s.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/kdl-fdcf003d-s.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Life And Hope - L - Silver ST</title>
       <link>http://localhost:1313/products/lah-9ea24aea-s.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/lah-9ea24aea-s.md/</guid>
@@ -33,6 +54,13 @@
       <link>http://localhost:1313/products/lms-6a0198b8-gg.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/lms-6a0198b8-gg.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lion Monumental Sculpture - XT - Silver ST</title>
+      <link>http://localhost:1313/products/lms-19e4b457-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/lms-19e4b457-ss.md/</guid>
       <description></description>
     </item>
     <item>
@@ -50,7 +78,7 @@
       <description></description>
     </item>
     <item>
-      <title>Mustang Origin - SJ - Natural Silver Stainless - Wood Combine</title>
+      <title>Mustang Origin - SJ - Natural Silver Stainless</title>
       <link>http://localhost:1313/products/sml-f12a8d87-nss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/sml-f12a8d87-nss.md/</guid>
@@ -58,23 +86,16 @@
     </item>
     <item>
       <title>Mustang Origin - SJ - Silver ST</title>
+      <link>http://localhost:1313/products/pms-79192145-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pms-79192145-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mustang Origin - SJ - Silver ST</title>
       <link>http://localhost:1313/products/spm-45de7a31-ss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/spm-45de7a31-ss.md/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>New Mustang - SJ - Black Silver TP</title>
-      <link>http://localhost:1313/products/nmh-54297ed1-bst.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/nmh-54297ed1-bst.md/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>New Mustang - SJ - Silver ST</title>
-      <link>http://localhost:1313/products/nmh-12c746ed-ss.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/nmh-12c746ed-ss.md/</guid>
       <description></description>
     </item>
     <item>
@@ -92,17 +113,31 @@
       <description></description>
     </item>
     <item>
-      <title>Pouncing Panther - M - Natural Gold Glossy - Wood Base</title>
+      <title>Peak Stag - XT - Silver ST - Alu Base</title>
+      <link>http://localhost:1313/products/sps-083ea7b7-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sps-083ea7b7-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pouncing Panther - L - Natural Gold Glossy</title>
       <link>http://localhost:1313/products/pps-9f362f38-gg.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/pps-9f362f38-gg.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Pouncing Panther - M - Natural Silver Stainless - Wood Base</title>
+      <title>Pouncing Panther - L - Natural Silver Stainless</title>
       <link>http://localhost:1313/products/pps-d1388a01-nss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/pps-d1388a01-nss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pouncing Panther - L - Silver ST</title>
+      <link>http://localhost:1313/products/pps-7bca853b-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pps-7bca853b-ss.md/</guid>
       <description></description>
     </item>
     <item>
@@ -113,31 +148,10 @@
       <description></description>
     </item>
     <item>
-      <title>Serene Stag - M - Silver ST</title>
-      <link>http://localhost:1313/products/ss-0b1748cd-ss.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/ss-0b1748cd-ss.md/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Silver Peak Stag - SJ - Silver ST - Alu Base</title>
-      <link>http://localhost:1313/products/sps-083ea7b7-ss.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/sps-083ea7b7-ss.md/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Stainless Bull - J - Silver ST</title>
       <link>http://localhost:1313/products/spb-7496140a-ss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/spb-7496140a-ss.md/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Swimmer In Circle - XT - Silver ST</title>
-      <link>http://localhost:1313/products/sic-b93637f6-ss.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/sic-b93637f6-ss.md/</guid>
       <description></description>
     </item>
     <item>
@@ -148,10 +162,31 @@
       <description></description>
     </item>
     <item>
+      <title>Tail Up Horse - J - Silver ST</title>
+      <link>http://localhost:1313/products/stu-4f80af11-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/stu-4f80af11-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Walking Full Horse - Silver ST</title>
+      <link>http://localhost:1313/products/whs-eb20501b-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/whs-eb20501b-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Walking Horse - J - Silver ST</title>
       <link>http://localhost:1313/products/swp-e36462cc-ss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/swp-e36462cc-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Walking Horse - M - Natural Silver Stainless</title>
+      <link>http://localhost:1313/products/swh-a87af36d-nss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/swh-a87af36d-nss.md/</guid>
       <description></description>
     </item>
   </channel>

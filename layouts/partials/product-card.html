@@ -5,6 +5,7 @@
             src="{{ .Params.main_image }}"
             alt="{{ .LinkTitle }}"
             loading="lazy"
+            {{/* If the role-based main image fails, try ERP Item.image once. */}}
             onerror="this.onerror=null;this.src='{{ .Params.thumbnail }}';"
           >
         </div>
@@ -12,4 +13,3 @@
         <h3 style="text-align:center;">{{ .Title }}</h3>
       </a>
     </div>
-

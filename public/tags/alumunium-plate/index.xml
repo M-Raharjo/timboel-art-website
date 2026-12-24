@@ -8,10 +8,17 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/alumunium-plate/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Chess Bishop - XT - Natural Silver - Plate - ARA</title>
-      <link>http://localhost:1313/products/cbr-2e0ac8e0-ns.md/</link>
+      <title>Eagle Up Wing - SJ - Natural Silver</title>
+      <link>http://localhost:1313/products/ejw-b5218941-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/cbr-2e0ac8e0-ns.md/</guid>
+      <guid>http://localhost:1313/products/ejw-b5218941-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Native American Spear Warrior - XJ - Natural Silver</title>
+      <link>http://localhost:1313/products/nas-95f77e29-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/nas-95f77e29-ns.md/</guid>
       <description></description>
     </item>
     <item>
@@ -22,24 +29,59 @@
       <description></description>
     </item>
     <item>
-      <title>Rak Botol V - J - Natural Silver - Alumunium Plate - Plentosan</title>
+      <title>Nose Up Elephant - S - Natural Silver</title>
+      <link>http://localhost:1313/products/gbn-gbelup50-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gbn-gbelup50-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rak Botol V - J - Natural Silver - Plentosan</title>
       <link>http://localhost:1313/products/rbv-c812c6cf-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/rbv-c812c6cf-ns.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Standing Chinese Warrior - XJ - Natural Silver - Plate - Right Spear (Wood)</title>
+      <title>Sea Horse - T - Natural Silver</title>
+      <link>http://localhost:1313/products/shw-ef019b3a-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/shw-ef019b3a-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sea Horse - XT - Natural Silver</title>
+      <link>http://localhost:1313/products/shw-5c3a92af-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/shw-5c3a92af-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Silent Grace - XJ - Bronze Brown</title>
+      <link>http://localhost:1313/products/sgp-plalsgrc-bb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sgp-plalsgrc-bb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Soaring Eagle - M - Natural Silver</title>
+      <link>http://localhost:1313/products/nwh-8db43aa4-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/nwh-8db43aa4-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Standing Chinese Warrior - XJ - Natural Silver</title>
       <link>http://localhost:1313/products/cw-chnwr190-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/cw-chnwr190-ns.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Walking Lion Dramatic - T - Natural Silver</title>
-      <link>http://localhost:1313/products/wld-4a2d8bcb-ns.md/</link>
+      <title>Walking Lion - L - Natural Silver</title>
+      <link>http://localhost:1313/products/wwl-a91fbff4-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/wld-4a2d8bcb-ns.md/</guid>
+      <guid>http://localhost:1313/products/wwl-a91fbff4-ns.md/</guid>
       <description></description>
     </item>
     <item>
@@ -47,6 +89,13 @@
       <link>http://localhost:1313/products/wwm-df34c5a2-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/wwm-df34c5a2-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Woven Walking Horse - Black Silver TP</title>
+      <link>http://localhost:1313/products/awf-7a0768f2-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/awf-7a0768f2-bst.md/</guid>
       <description></description>
     </item>
   </channel>

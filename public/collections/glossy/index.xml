@@ -8,10 +8,31 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/collections/glossy/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Aballon - S - White Tree CR</title>
+      <link>http://localhost:1313/products/a-5f660326-wtc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/a-5f660326-wtc.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Abinaya - L - Red Abstract SR CR</title>
       <link>http://localhost:1313/products/a-eb5e20a0-ras.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/a-eb5e20a0-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Abinaya - L - White Black Strimin CR</title>
+      <link>http://localhost:1313/products/a-3314faea-wbs.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/a-3314faea-wbs.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Abinaya - M - Leaves Line Blue</title>
+      <link>http://localhost:1313/products/a-09b08941-llb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/a-09b08941-llb.md/</guid>
       <description></description>
     </item>
     <item>
@@ -22,24 +43,80 @@
       <description></description>
     </item>
     <item>
-      <title>Couple Bottle - M - White Abstract SR CR</title>
-      <link>http://localhost:1313/products/cb-fb03a089-was.md/</link>
+      <title>Avocado - M - Sunset Line</title>
+      <link>http://localhost:1313/products/a-avocdo30-sl.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/cb-fb03a089-was.md/</guid>
+      <guid>http://localhost:1313/products/a-avocdo30-sl.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Couple Bottle - S - White Abstract SR CR</title>
-      <link>http://localhost:1313/products/cb-f54ccef8-was.md/</link>
+      <title>Ball Pot - S - White Black Decoratif</title>
+      <link>http://localhost:1313/products/bpm-fac41f95-wbd.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/cb-f54ccef8-was.md/</guid>
+      <guid>http://localhost:1313/products/bpm-fac41f95-wbd.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Cowrena - M - White Abstract SR CR</title>
-      <link>http://localhost:1313/products/gc-582aa6b6-was.md/</link>
+      <title>Ball Pot - XS - Black Flower</title>
+      <link>http://localhost:1313/products/bps-tcball15-bf.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gc-582aa6b6-was.md/</guid>
+      <guid>http://localhost:1313/products/bps-tcball15-bf.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cangklek - L - Benetton</title>
+      <link>http://localhost:1313/products/pcl-1cca1eb1-b.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pcl-1cca1eb1-b.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cangklek Ani - M - Black Flower</title>
+      <link>http://localhost:1313/products/cam-canimn18-bf.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/cam-canimn18-bf.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cangklek Ani - M - White Black Decoratif</title>
+      <link>http://localhost:1313/products/cam-34879681-wbd.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/cam-34879681-wbd.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cangklek Ani - S - Black Flower</title>
+      <link>http://localhost:1313/products/cat-canitn14-bf.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/cat-canitn14-bf.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Couple Bottle - L - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/gcb-7d4df712-ras.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gcb-7d4df712-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cowrena - L - White Abstract SR CR</title>
+      <link>http://localhost:1313/products/gc-6e23ce00-was.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gc-6e23ce00-was.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cowrena - L - White Tree CR</title>
+      <link>http://localhost:1313/products/gc-80fa9b02-wtc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gc-80fa9b02-wtc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cowrena - M - White Tree CR</title>
+      <link>http://localhost:1313/products/gc-57b9b020-wtc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gc-57b9b020-wtc.md/</guid>
       <description></description>
     </item>
     <item>
@@ -50,66 +127,66 @@
       <description></description>
     </item>
     <item>
-      <title>Cut Tambora - XT - White Abstract SR CR</title>
-      <link>http://localhost:1313/products/gct-472a36ad-was.md/</link>
+      <title>Cubism Modeling Woman - J - Black Glossy RH</title>
+      <link>http://localhost:1313/products/lpm-fd8695a5-bgr.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gct-472a36ad-was.md/</guid>
+      <guid>http://localhost:1313/products/lpm-fd8695a5-bgr.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Deswita - M - White Abstract SR CR</title>
-      <link>http://localhost:1313/products/gd-fd0f8223-was.md/</link>
+      <title>Dania - S - White Black Decoratif</title>
+      <link>http://localhost:1313/products/d-aa6b4575-wbd.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gd-fd0f8223-was.md/</guid>
+      <guid>http://localhost:1313/products/d-aa6b4575-wbd.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Deswita - XT - Black Abstract SR CR</title>
-      <link>http://localhost:1313/products/gd-b0e5d8ce-bas.md/</link>
+      <title>Destin Bottle - L - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/db-967af590-ras.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gd-b0e5d8ce-bas.md/</guid>
+      <guid>http://localhost:1313/products/db-967af590-ras.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Deswita - XT - White Abstract SR CR</title>
-      <link>http://localhost:1313/products/gd-2374be46-was.md/</link>
+      <title>Destin Bottle - M - White Cartoon CR</title>
+      <link>http://localhost:1313/products/db-c1c5ed9b-wcc.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gd-2374be46-was.md/</guid>
+      <guid>http://localhost:1313/products/db-c1c5ed9b-wcc.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Drum - L - Tosca GL White Lightning</title>
-      <link>http://localhost:1313/products/gdp-32272f4f-tgw.md/</link>
+      <title>Destin Bottle - S - White Cartoon CR</title>
+      <link>http://localhost:1313/products/db-5385c911-wcc.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gdp-32272f4f-tgw.md/</guid>
+      <guid>http://localhost:1313/products/db-5385c911-wcc.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Drum - L - White Abstract SR CR</title>
-      <link>http://localhost:1313/products/gdp-f2b11f73-was.md/</link>
+      <title>Deswita - T - White Cartoon CR</title>
+      <link>http://localhost:1313/products/gd-ca46832f-wcf.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gdp-f2b11f73-was.md/</guid>
+      <guid>http://localhost:1313/products/gd-ca46832f-wcf.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Glass Pot - M - Black Abstract SR CR</title>
-      <link>http://localhost:1313/products/ggp-fd7007f5-bas.md/</link>
+      <title>Donat - L - White Cartoon CR</title>
+      <link>http://localhost:1313/products/gdp-21b5d7ed-wcc.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/ggp-fd7007f5-bas.md/</guid>
+      <guid>http://localhost:1313/products/gdp-21b5d7ed-wcc.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Hp Bottle - M - White Abstract SR CR</title>
-      <link>http://localhost:1313/products/hb-3406a921-was.md/</link>
+      <title>Drum - M - White Cartoon CR</title>
+      <link>http://localhost:1313/products/gdp-95305ba5-wcc.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/hb-3406a921-was.md/</guid>
+      <guid>http://localhost:1313/products/gdp-95305ba5-wcc.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Hp Bottle - S - White Abstract SR CR</title>
-      <link>http://localhost:1313/products/hb-fb85ac85-was.md/</link>
+      <title>Fanni - L - White Black Decoratif</title>
+      <link>http://localhost:1313/products/f-22040665-wbd.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/hb-fb85ac85-was.md/</guid>
+      <guid>http://localhost:1313/products/f-22040665-wbd.md/</guid>
       <description></description>
     </item>
     <item>
@@ -120,6 +197,27 @@
       <description></description>
     </item>
     <item>
+      <title>Indian - L - White Cartoon CR</title>
+      <link>http://localhost:1313/products/gip-f2ad0ade-wcc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gip-f2ad0ade-wcc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kasti Langsing - L - White Tree CR</title>
+      <link>http://localhost:1313/products/vtl-63630b01-wtc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vtl-63630b01-wtc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kasti Langsing - M - Leaves Line Blue</title>
+      <link>http://localhost:1313/products/vtm-271692fc-llb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vtm-271692fc-llb.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Kasuari - M - Art White Blue Polish</title>
       <link>http://localhost:1313/products/gk-81a1fc80-awb.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -127,10 +225,52 @@
       <description></description>
     </item>
     <item>
-      <title>Malino - M - Black Abstract SR CR</title>
-      <link>http://localhost:1313/products/gm-51b518ae-bas.md/</link>
+      <title>Lonjong - L - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/vll-bce7e373-ras.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gm-51b518ae-bas.md/</guid>
+      <guid>http://localhost:1313/products/vll-bce7e373-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lonjong - M - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/vlm-741416cc-ras.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vlm-741416cc-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lonjong - S - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/vls-bac4631d-ras.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vls-bac4631d-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Malino - T - White Cartoon CR</title>
+      <link>http://localhost:1313/products/gmp-2ba879c1-wcc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gmp-2ba879c1-wcc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Malino - XT - White Tree CR</title>
+      <link>http://localhost:1313/products/gmp-c615f344-wtc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gmp-c615f344-wtc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mickey - S - Leaves Line Blue</title>
+      <link>http://localhost:1313/products/mb-553d602c-llb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/mb-553d602c-llb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Oval Polos - S - White Black Decoratif</title>
+      <link>http://localhost:1313/products/pop-effe194f-wbd.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pop-effe194f-wbd.md/</guid>
       <description></description>
     </item>
     <item>
@@ -141,17 +281,31 @@
       <description></description>
     </item>
     <item>
-      <title>Pear Bottle - J - White Black Strimin CR</title>
-      <link>http://localhost:1313/products/gpb-a7f04a69-wbs.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gpb-a7f04a69-wbs.md/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Pear Bottle - XJ - White Black Strimin CR</title>
       <link>http://localhost:1313/products/gpb-e7ff8684-wbs.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/gpb-e7ff8684-wbs.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pion - M - Leaves Line Blue</title>
+      <link>http://localhost:1313/products/vpl-649b3c29-llb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vpl-649b3c29-llb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pion - S - White Black Decoratif</title>
+      <link>http://localhost:1313/products/pm-b7fb7fc5-wbd.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pm-b7fb7fc5-wbd.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Plain Pot - T - Black Abstract SR CR</title>
+      <link>http://localhost:1313/products/gpp-grcpl100-bas.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gpp-grcpl100-bas.md/</guid>
       <description></description>
     </item>
     <item>
@@ -162,10 +316,45 @@
       <description></description>
     </item>
     <item>
+      <title>Plain Pot - XT - Black Abstract SR CR</title>
+      <link>http://localhost:1313/products/gpp-grplp120-bas.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gpp-grplp120-bas.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Plain Pot - XT - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/gpp-gppra120-ras.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gpp-gppra120-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ponds Bottle - M - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/gpb-83e448f9-ras.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gpb-83e448f9-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Roda Bottle - T - White Abstract SR CR</title>
+      <link>http://localhost:1313/products/grw-233b58f5-was.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/grw-233b58f5-was.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Sexy Flower - L - Art White Blue Polish</title>
       <link>http://localhost:1313/products/gsf-4305cce9-awb.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/gsf-4305cce9-awb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sexy Flower - L - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/gsf-sxfras80-ras.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gsf-sxfras80-ras.md/</guid>
       <description></description>
     </item>
     <item>
@@ -176,45 +365,73 @@
       <description></description>
     </item>
     <item>
-      <title>Silke Sexy - XT - Art White Blue Polish</title>
-      <link>http://localhost:1313/products/gss-649da6fe-awb.md/</link>
+      <title>Sexy Flower - T - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/gsf-sxfra100-ras.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gss-649da6fe-awb.md/</guid>
+      <guid>http://localhost:1313/products/gsf-sxfra100-ras.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Tulip - XJ - Black Abstract SR CR</title>
-      <link>http://localhost:1313/products/gtp-f2df3715-bas.md/</link>
+      <title>Sexy Flower - T - White Tree CR</title>
+      <link>http://localhost:1313/products/gsf-56acce03-wtc.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gtp-f2df3715-bas.md/</guid>
+      <guid>http://localhost:1313/products/gsf-56acce03-wtc.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Ulfa - T - White Abstract SR CR</title>
-      <link>http://localhost:1313/products/gu-d6cf74d5-was.md/</link>
+      <title>Sexy Flower - XT - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/gsf-sxfra120-ras.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gu-d6cf74d5-was.md/</guid>
+      <guid>http://localhost:1313/products/gsf-sxfra120-ras.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Viola - T - Black Abstract SR CR</title>
-      <link>http://localhost:1313/products/gv-86e3de02-bas.md/</link>
+      <title>Sexy Flower - XT - White Abstract SR CR</title>
+      <link>http://localhost:1313/products/grc-sxyfl120-was.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gv-86e3de02-bas.md/</guid>
+      <guid>http://localhost:1313/products/grc-sxyfl120-was.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>WG Bottle - L - Black Abstract SR CR</title>
-      <link>http://localhost:1313/products/gwb-aef6b3a1-bas.md/</link>
+      <title>Sexy Flower - XT - White Tree CR</title>
+      <link>http://localhost:1313/products/gsf-76946204-wt.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gwb-aef6b3a1-bas.md/</guid>
+      <guid>http://localhost:1313/products/gsf-76946204-wt.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>WG Bottle - T - Black Abstract SR CR</title>
-      <link>http://localhost:1313/products/gwb-14d7e2c6-bas.md/</link>
+      <title>Silke No Handle - J - Black Abstract SR CR</title>
+      <link>http://localhost:1313/products/gsn-gslnh120-bas.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/gwb-14d7e2c6-bas.md/</guid>
+      <guid>http://localhost:1313/products/gsn-gslnh120-bas.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Silke No Handle - J - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/gsn-snhra120-ras.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gsn-snhra120-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tulip - XJ - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/gtp-tlpra150-ras.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gtp-tlpra150-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ulfa - M - White Abstract SR CR</title>
+      <link>http://localhost:1313/products/gu-6faad1b3-was.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gu-6faad1b3-was.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Venus - L - Benetton</title>
+      <link>http://localhost:1313/products/gv-13739c0a-b.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gv-13739c0a-b.md/</guid>
       <description></description>
     </item>
   </channel>

@@ -1,4 +1,6 @@
-{{/*  This is the tempalte where you see when you click the collections tab, each collection card is a 'folder' for the colleciton  */}}
+{{/* Hugo uses this template for /collections/. Each taxonomy term becomes one
+     card linking to /collections/<term>/. Product assignments come from the
+     virtual pages' `collections` parameter in content/products/_content.gotmpl. */}}
 
 {{ define "main" }}
 <main class="collections">
@@ -15,12 +17,14 @@
       {{ $p := .Page }}
       {{ $cover := "" }}
 
-      {{/* Manual override from term bundle */}}
+      {{/* A collection bundle may set main_image in
+           content/collections/<term>/_index.md to control its card cover. */}}
       {{ with $p.Params.main_image }}
         {{ $cover = . }}
       {{ end }}
 
-      {{/* Fallback to first product in this collection */}}
+      {{/* Without a manual cover, find products assigned to this exact term and
+           use the first available product image. */}}
       {{ if not $cover }}
         {{ $term := $p.Title }}
         {{ $pages := where site.RegularPages "Params.collections" "intersect" (slice $term) }}

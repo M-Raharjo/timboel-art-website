@@ -1,5 +1,7 @@
 {{/* layouts/_default/content-adapter.gotmpl */}}
 
+{{/* CI refreshes this local asset from ERP before building. Local builds use the
+     checked-in copy, so they do not depend on ERP being reachable. */}}
 {{ $url := "https://kirun.pttimboel.com/files/website-products.json" }}
 {{ $res := resources.Get "data/website-products.json" }}
 {{/* $res := resources.GetRemote $url */}}
@@ -7,7 +9,8 @@
 
 {{ range $items }}
 
-  {{/* Draft logic:
+  {{/* Only published Items with an ERP Item.image enter production lists,
+       including collection pages. Role-based images alone do not pass this gate.
     - publish_item must be 1
     - AND item_image must be non-empty
   */}}
@@ -61,6 +64,8 @@
 
 
 
+{{/* `collections` is the taxonomy handoff. Hugo uses these JSON values to
+     assign this virtual product page to one or more collection terms. */}}
 {{ $params := dict
   "item_id"       .item_code
   "name"          $name
@@ -68,6 +73,7 @@
   "weight"        .berat
   "cbm"           .cbm
   "collections"   .collection_list
+  "benang_merah"  .benang_merah
   "panjang"       .panjang
   "lebar"         .lebar
   "tinggi"        .tinggi
@@ -85,6 +91,8 @@
     "value"     .website_description
   }}
 
+  {{/* AddPage creates the product page in memory; no product Markdown file is
+       needed. The item code supplies the stable product URL. */}}
   {{ $.AddPage (dict
     "path"    (printf "%s.md" $slug)
     "title"   $name

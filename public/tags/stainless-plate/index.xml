@@ -8,6 +8,27 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/stainless-plate/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Attitude Devant - J - Silver ST</title>
+      <link>http://localhost:1313/products/adr-ringdev1-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/adr-ringdev1-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ballet Single - J - Silver ST</title>
+      <link>http://localhost:1313/products/sbs-a1d31273-s.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sbs-a1d31273-s.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ballet Single - J - White CT</title>
+      <link>http://localhost:1313/products/sbs-2d531b2a-wc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sbs-2d531b2a-wc.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Brooding Statue - J - Silver ST</title>
       <link>http://localhost:1313/products/sbs-a5ada545-ss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -22,6 +43,13 @@
       <description></description>
     </item>
     <item>
+      <title>Gentle Giant - T - Silver ST</title>
+      <link>http://localhost:1313/products/ggs-da94b090-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ggs-da94b090-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Jumping Bull - T - Silver ST</title>
       <link>http://localhost:1313/products/sjb-83f30e3d-ss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -29,7 +57,14 @@
       <description></description>
     </item>
     <item>
-      <title>Life And Hope - SJ - Silver ST</title>
+      <title>Kehidupan Dalam Lengkung - T - Silver ST</title>
+      <link>http://localhost:1313/products/kdl-fdcf003d-s.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/kdl-fdcf003d-s.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Life And Hope - L - Silver ST</title>
       <link>http://localhost:1313/products/lah-9ea24aea-s.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/lah-9ea24aea-s.md/</guid>
@@ -47,6 +82,34 @@
       <link>http://localhost:1313/products/spm-45de7a31-ss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/spm-45de7a31-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Swimming Hover Wire - Silver ST</title>
+      <link>http://localhost:1313/products/ssh-baf64544-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ssh-baf64544-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tail Up Horse - J - Silver ST</title>
+      <link>http://localhost:1313/products/stu-4f80af11-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/stu-4f80af11-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Thin Slice - S - Silver ST - Layered Form</title>
+      <link>http://localhost:1313/products/tss-stlslice-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/tss-stlslice-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Uplifted Gaze Eclipse - Silver ST</title>
+      <link>http://localhost:1313/products/ugr-ringaze1-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ugr-ringaze1-ss.md/</guid>
       <description></description>
     </item>
     <item>

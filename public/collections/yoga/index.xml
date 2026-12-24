@@ -8,7 +8,7 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/collections/yoga/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Fell Your Self - M - Black Silver TP - Line</title>
+      <title>Fell Your Self - M - Black Silver TP</title>
       <link>http://localhost:1313/products/afy-ed088cae-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/afy-ed088cae-bst.md/</guid>
@@ -22,10 +22,10 @@
       <description></description>
     </item>
     <item>
-      <title>Meditation Woman - T - Black Silver TP</title>
-      <link>http://localhost:1313/products/amw-d290d30b-bst.md/</link>
+      <title>Lifted Yoga Mini</title>
+      <link>http://localhost:1313/products/aly-772ab5dd-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/amw-d290d30b-bst.md/</guid>
+      <guid>http://localhost:1313/products/aly-772ab5dd-bst.md/</guid>
       <description></description>
     </item>
     <item>
@@ -36,10 +36,24 @@
       <description></description>
     </item>
     <item>
-      <title>Stonden Line - XT - Black Silver TP</title>
-      <link>http://localhost:1313/products/asl-6af74b2f-bst.md/</link>
+      <title>Silent Grace - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/ysl-ygstl155-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/asl-6af74b2f-bst.md/</guid>
+      <guid>http://localhost:1313/products/ysl-ygstl155-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Silent Grace - XJ - Bronze Brown</title>
+      <link>http://localhost:1313/products/sgp-plalsgrc-bb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sgp-plalsgrc-bb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Thin Slice - S - Silver ST - Layered Form</title>
+      <link>http://localhost:1313/products/tss-stlslice-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/tss-stlslice-ss.md/</guid>
       <description></description>
     </item>
   </channel>

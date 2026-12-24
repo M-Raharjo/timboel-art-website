@@ -8,10 +8,38 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/sets/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Lotus Leaf - L - Black Silver TP - Set 3</title>
-      <link>http://localhost:1313/products/dts-0aeaf139-bst.md/</link>
+      <title>Happy Climbing Man - XS - Black Silver TP</title>
+      <link>http://localhost:1313/products/hcm-65d37a2c-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/dts-0aeaf139-bst.md/</guid>
+      <guid>http://localhost:1313/products/hcm-65d37a2c-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Happy Climbing Man - XS - Brilliant Gold Black</title>
+      <link>http://localhost:1313/products/hcm-5ca2ebaa-bgb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/hcm-5ca2ebaa-bgb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Herd of Elephants - Turquoise</title>
+      <link>http://localhost:1313/products/grs-b6c05f03-t.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/grs-b6c05f03-t.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lotus Bloom - S - Silver ST</title>
+      <link>http://localhost:1313/products/lb-27868044-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/lb-27868044-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mawar - S - Red</title>
+      <link>http://localhost:1313/products/bms-cd52393e-r.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/bms-cd52393e-r.md/</guid>
       <description></description>
     </item>
     <item>
@@ -22,10 +50,31 @@
       <description></description>
     </item>
     <item>
-      <title>Seagulls Bird - S - Black Silver TP</title>
-      <link>http://localhost:1313/products/sbs-d5c1acad-bst.md/</link>
+      <title>Mother Elephant &amp; Calf</title>
+      <link>http://localhost:1313/products/fmi-d391d498-s.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/sbs-d5c1acad-bst.md/</guid>
+      <guid>http://localhost:1313/products/fmi-d391d498-s.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>paus poise - XS - dark blue and white</title>
+      <link>http://localhost:1313/products/pp-f0028f6a-dba.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pp-f0028f6a-dba.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>paus poise - XS - soft blue and white</title>
+      <link>http://localhost:1313/products/pp-3c811b39-sba.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pp-3c811b39-sba.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ukir Horse - XS - Burning Orange PK</title>
+      <link>http://localhost:1313/products/ush-2cd3c19d-bop.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ush-2cd3c19d-bop.md/</guid>
       <description></description>
     </item>
   </channel>

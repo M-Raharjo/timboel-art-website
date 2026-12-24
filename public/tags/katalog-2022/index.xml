@@ -8,6 +8,20 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/katalog-2022/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Beautiful Woman - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/abw-28510b61-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/abw-28510b61-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Biola Woman - T - Black Silver TP</title>
+      <link>http://localhost:1313/products/abw-96faf586-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/abw-96faf586-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Body Balance Line - T - Black Silver TP</title>
       <link>http://localhost:1313/products/abb-24c3315f-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -15,24 +29,38 @@
       <description></description>
     </item>
     <item>
-      <title>Climbing Figure - XJ - Black Silver TP - Rope</title>
+      <title>Climbing Figure - XJ - Black Silver TP</title>
       <link>http://localhost:1313/products/cfw-333e8d8a-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/cfw-333e8d8a-bst.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Fell Your Self - M - Black Silver TP - Line</title>
+      <title>Fell Your Self - M - Black Silver TP</title>
       <link>http://localhost:1313/products/afy-ed088cae-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/afy-ed088cae-bst.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Meditation Woman - T - Black Silver TP</title>
-      <link>http://localhost:1313/products/amw-d290d30b-bst.md/</link>
+      <title>Lady in Contemplation - Black Silver TP</title>
+      <link>http://localhost:1313/products/aml-15895b7c-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/amw-d290d30b-bst.md/</guid>
+      <guid>http://localhost:1313/products/aml-15895b7c-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lady in Contemplation - Mini - Black Silver TP</title>
+      <link>http://localhost:1313/products/ams-bc61d7d1-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ams-bc61d7d1-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lifted Dog - L - Black Silver TP</title>
+      <link>http://localhost:1313/products/ald-8206dca2-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ald-8206dca2-bst.md/</guid>
       <description></description>
     </item>
     <item>
@@ -43,10 +71,45 @@
       <description></description>
     </item>
     <item>
+      <title>Rhino Combine - T - Natural Black Silver Dot</title>
+      <link>http://localhost:1313/products/wrc-e71c4c42-nbs.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wrc-e71c4c42-nbs.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rice Doll - J - Natural Black Silver TP</title>
+      <link>http://localhost:1313/products/wrd-6863e05b-nbs.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wrd-6863e05b-nbs.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Scorpion Line - XT - Black Silver TP</title>
       <link>http://localhost:1313/products/ass-40ca7398-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/ass-40ca7398-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sitting Lion - J - Natural Silver</title>
+      <link>http://localhost:1313/products/wsl-2698c7e5-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wsl-2698c7e5-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Spider Hanging Metal - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/ash-8ad21532-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ash-8ad21532-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Splendor Horse - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/ash-2db4a501-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ash-2db4a501-bst.md/</guid>
       <description></description>
     </item>
     <item>
@@ -57,10 +120,24 @@
       <description></description>
     </item>
     <item>
-      <title>Stonden Line - XT - Black Silver TP</title>
-      <link>http://localhost:1313/products/asl-6af74b2f-bst.md/</link>
+      <title>Stonden Grid - S - Black Silver TP</title>
+      <link>http://localhost:1313/products/ass-7e3ed477-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/asl-6af74b2f-bst.md/</guid>
+      <guid>http://localhost:1313/products/ass-7e3ed477-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Streched Out Line - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/aso-5f7d2b1f-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/aso-5f7d2b1f-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tiptoe - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/atm-4b2ed601-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/atm-4b2ed601-bst.md/</guid>
       <description></description>
     </item>
     <item>
@@ -71,17 +148,24 @@
       <description></description>
     </item>
     <item>
-      <title>Up Down Line - J - Black Silver TP</title>
+      <title>Up Down Line - T - Black Silver TP</title>
       <link>http://localhost:1313/products/aud-8071090a-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/aud-8071090a-bst.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Walking Horse - XJ - Natural Black Silver TP</title>
+      <title>Walking Horse - J - Natural Black Silver TP</title>
       <link>http://localhost:1313/products/nwh-a7ff7c9e-nbs.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/nwh-a7ff7c9e-nbs.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Walking Lion - L - Natural Silver</title>
+      <link>http://localhost:1313/products/wwl-a91fbff4-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wwl-a91fbff4-ns.md/</guid>
       <description></description>
     </item>
   </channel>

@@ -8,7 +8,21 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/sewing-motif/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Running Horse - SJ - Black Silver TP</title>
+      <title>Gentong Frankens - M - Fossil Blue</title>
+      <link>http://localhost:1313/products/ggf-gfran100-fb2.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ggf-gfran100-fb2.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gentong Frankens - M - White Wash Grey</title>
+      <link>http://localhost:1313/products/ggf-gfrnk100-wwg.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ggf-gfrnk100-wwg.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Running Horse Jaitan - SJ - Black Silver TP</title>
       <link>http://localhost:1313/products/arh-f260bbce-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/arh-f260bbce-bst.md/</guid>

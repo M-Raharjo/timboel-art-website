@@ -11,6 +11,8 @@ title = 'Timboel'
     'https://kirun.pttimboel.com/'
     ]
 [taxonomies]
+  # Hugo turns each value in a page's `collections` parameter into:
+  # /collections/ (all terms) and /collections/<term>/ (matching pages).
   category = 'categories'
   tag = 'tags'
   collection = 'collections'

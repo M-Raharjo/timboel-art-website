@@ -8,24 +8,52 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/aluminium-base/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Kalpataru Peak Stag - SJ - Black Silver TP - Alu Base</title>
-      <link>http://localhost:1313/products/kps-e08c47c2-bst.md/</link>
+      <title>Dancing Manta</title>
+      <link>http://localhost:1313/products/wrl-aluwavel-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/kps-e08c47c2-bst.md/</guid>
+      <guid>http://localhost:1313/products/wrl-aluwavel-bst.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Peak Stag - L - Black Silver TP - Alu Base</title>
-      <link>http://localhost:1313/products/mps-b3585856-bst.md/</link>
+      <title>Dancing Woman Girandoise</title>
+      <link>http://localhost:1313/products/grd-alugrnds-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/mps-b3585856-bst.md/</guid>
+      <guid>http://localhost:1313/products/grd-alugrnds-bst.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Silver Peak Stag - SJ - Silver ST - Alu Base</title>
+      <title>Guardanta Carved - XT - Black Silver TP</title>
+      <link>http://localhost:1313/products/grd-aluguard-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/grd-aluguard-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>New Mustang - SJ - Black Silver TP</title>
+      <link>http://localhost:1313/products/nmh-54297ed1-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/nmh-54297ed1-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Peak Stag - XT - Silver ST - Alu Base</title>
       <link>http://localhost:1313/products/sps-083ea7b7-ss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/sps-083ea7b7-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pouncing Panther - L - Silver ST</title>
+      <link>http://localhost:1313/products/pps-7bca853b-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pps-7bca853b-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Unicorn Horse Combination - Natural Silver</title>
+      <link>http://localhost:1313/products/nmh-6bdd97dc-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/nmh-6bdd97dc-ns.md/</guid>
       <description></description>
     </item>
   </channel>

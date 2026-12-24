@@ -22,7 +22,7 @@
       <description></description>
     </item>
     <item>
-      <title>Dynamic Equilibrium - XJ - Black Silver TP</title>
+      <title>Dynamic Equilibrium - SJ - Black Silver TP</title>
       <link>http://localhost:1313/products/de-7ccce140-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/de-7ccce140-bst.md/</guid>
@@ -36,10 +36,17 @@
       <description></description>
     </item>
     <item>
-      <title>Mustang Horse - XJ - Natural Silver - Horn</title>
-      <link>http://localhost:1313/products/nmh-6bdd97dc-ns.md/</link>
+      <title>Native American Spear Warrior - XJ - Natural Silver</title>
+      <link>http://localhost:1313/products/nas-95f77e29-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/nmh-6bdd97dc-ns.md/</guid>
+      <guid>http://localhost:1313/products/nas-95f77e29-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>New Hang Eagle - L - Natural Silver</title>
+      <link>http://localhost:1313/products/whe-c2870d2a-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/whe-c2870d2a-ns.md/</guid>
       <description></description>
     </item>
     <item>
@@ -50,24 +57,94 @@
       <description></description>
     </item>
     <item>
-      <title>Pony Tailed Woman - XT - Black Silver TP - Hanging</title>
+      <title>Peak Stag - XT - Silver ST - Alu Base</title>
+      <link>http://localhost:1313/products/sps-083ea7b7-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sps-083ea7b7-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pony Tailed Woman - XT - Black Silver TP</title>
       <link>http://localhost:1313/products/mpt-94b9704a-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/mpt-94b9704a-bst.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Sculptural Rhytm - XT - Black Silver TP</title>
+      <title>Sculptural Rhytm - XT - Black Silver TP - Rope</title>
       <link>http://localhost:1313/products/sr-0028bf47-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/sr-0028bf47-bst.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Silver Peak Stag - SJ - Silver ST - Alu Base</title>
-      <link>http://localhost:1313/products/sps-083ea7b7-ss.md/</link>
+      <title>Sea Horse - XT - Natural Silver</title>
+      <link>http://localhost:1313/products/shw-5c3a92af-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/sps-083ea7b7-ss.md/</guid>
+      <guid>http://localhost:1313/products/shw-5c3a92af-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sitting Lion - J - Natural Silver</title>
+      <link>http://localhost:1313/products/wsl-2698c7e5-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wsl-2698c7e5-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Soaring Eagle - M - Natural Silver</title>
+      <link>http://localhost:1313/products/nwh-8db43aa4-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/nwh-8db43aa4-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Spider Hanging Metal - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/ash-8ad21532-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ash-8ad21532-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Splendor Horse - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/ash-2db4a501-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ash-2db4a501-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Standing Bear - J - Natural Silver</title>
+      <link>http://localhost:1313/products/wsb-4bbdcbf6-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wsb-4bbdcbf6-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Standing Bear - XT - Natural Silver</title>
+      <link>http://localhost:1313/products/wss-4b9c0b03-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wss-4b9c0b03-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Unicorn Horse Combination - Natural Silver</title>
+      <link>http://localhost:1313/products/nmh-6bdd97dc-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/nmh-6bdd97dc-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Walking Horse - M - Natural Silver Stainless</title>
+      <link>http://localhost:1313/products/swh-a87af36d-nss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/swh-a87af36d-nss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Walking Lion - L - Natural Silver</title>
+      <link>http://localhost:1313/products/wwl-a91fbff4-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wwl-a91fbff4-ns.md/</guid>
       <description></description>
     </item>
   </channel>

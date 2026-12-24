@@ -8,24 +8,17 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/kuda/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Black Forest Horse - J - Black Silver TP</title>
-      <link>http://localhost:1313/products/bfh-5dea7a92-bst.md/</link>
+      <title>Chisel Horse - XT - Natural Silver</title>
+      <link>http://localhost:1313/products/wch-dcb816a3-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/bfh-5dea7a92-bst.md/</guid>
+      <guid>http://localhost:1313/products/wch-dcb816a3-ns.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Chess Knight Horse 1 - XT - Natural Silver</title>
-      <link>http://localhost:1313/products/ckh-6509891b-ns.md/</link>
+      <title>Full Horse - J - Natural Silver</title>
+      <link>http://localhost:1313/products/wfh-3f0f262d-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/ckh-6509891b-ns.md/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Cobaltre - XJ - Natural Black Silver TP - Wood Base</title>
-      <link>http://localhost:1313/products/sc-a8ea83f4-nbs.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/sc-a8ea83f4-nbs.md/</guid>
+      <guid>http://localhost:1313/products/wfh-3f0f262d-ns.md/</guid>
       <description></description>
     </item>
     <item>
@@ -36,10 +29,31 @@
       <description></description>
     </item>
     <item>
-      <title>Kuda 70 - J - Natural Black Silver TP</title>
-      <link>http://localhost:1313/products/k7c-bba638c3-nbs.md/</link>
+      <title>krawang horse - S - burning black pk</title>
+      <link>http://localhost:1313/products/kh-5f2f5ffd-bbp.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/k7c-bba638c3-nbs.md/</guid>
+      <guid>http://localhost:1313/products/kh-5f2f5ffd-bbp.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>krawang horse - S - Burning Orange PK</title>
+      <link>http://localhost:1313/products/kh-7eadd2e3-bop.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/kh-7eadd2e3-bop.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kuda Jalan - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/kja-3394fe38-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/kja-3394fe38-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kuda Jalan - T - Natural Silver</title>
+      <link>http://localhost:1313/products/kjm-4bcf2ca8-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/kjm-4bcf2ca8-ns.md/</guid>
       <description></description>
     </item>
     <item>
@@ -50,6 +64,13 @@
       <description></description>
     </item>
     <item>
+      <title>Model Mustang - M - Natural Silver</title>
+      <link>http://localhost:1313/products/mmh-452e09bd-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/mmh-452e09bd-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Model Mustang Horse Combine - M - Natural Black Silver TP</title>
       <link>http://localhost:1313/products/mmh-07cf883b-nbs.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -57,38 +78,38 @@
       <description></description>
     </item>
     <item>
-      <title>Model Mustang Horse Combine - M - Natural Silver</title>
-      <link>http://localhost:1313/products/mmh-452e09bd-ns.md/</link>
+      <title>Mustang Frame - XJ - Black Silver TP</title>
+      <link>http://localhost:1313/products/ami-e357873c-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/mmh-452e09bd-ns.md/</guid>
+      <guid>http://localhost:1313/products/ami-e357873c-bst.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Mustang Horse - J - Natural Black Silver TP - Wood Combine</title>
-      <link>http://localhost:1313/products/mhc-4faa058d-nbs.md/</link>
+      <title>Mustang Horse - SJ - Natural Silver</title>
+      <link>http://localhost:1313/products/nmh-fec415e5-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/mhc-4faa058d-nbs.md/</guid>
+      <guid>http://localhost:1313/products/nmh-fec415e5-ns.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Mustang Horse - SJ - Black Silver TP</title>
-      <link>http://localhost:1313/products/ami-db33aefd-bst.md/</link>
+      <title>Mustang Horse - XJ - Natural Silver</title>
+      <link>http://localhost:1313/products/nmh-c010270c-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/ami-db33aefd-bst.md/</guid>
+      <guid>http://localhost:1313/products/nmh-c010270c-ns.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Mustang Horse - XJ - Natural Silver - Horn</title>
-      <link>http://localhost:1313/products/nmh-6bdd97dc-ns.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/nmh-6bdd97dc-ns.md/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Mustang Origin - SJ - Natural Silver Stainless - Wood Combine</title>
+      <title>Mustang Origin - SJ - Natural Silver Stainless</title>
       <link>http://localhost:1313/products/sml-f12a8d87-nss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/sml-f12a8d87-nss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mustang Origin - SJ - Silver ST</title>
+      <link>http://localhost:1313/products/pms-79192145-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pms-79192145-ss.md/</guid>
       <description></description>
     </item>
     <item>
@@ -106,7 +127,14 @@
       <description></description>
     </item>
     <item>
-      <title>Running Horse - SJ - Black Silver TP</title>
+      <title>Pelana Horse - S - Copper</title>
+      <link>http://localhost:1313/products/ku-ec62ed14-c.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ku-ec62ed14-c.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Running Horse Jaitan - SJ - Black Silver TP</title>
       <link>http://localhost:1313/products/arh-f260bbce-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/arh-f260bbce-bst.md/</guid>
@@ -127,6 +155,13 @@
       <description></description>
     </item>
     <item>
+      <title>Small Scale Steed - Brilliant Gold Black</title>
+      <link>http://localhost:1313/products/sss-6c57fe8f-bgb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sss-6c57fe8f-bgb.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Splendor Horse - J - Black Silver TP</title>
       <link>http://localhost:1313/products/ash-2db4a501-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -138,13 +173,6 @@
       <link>http://localhost:1313/products/sr-cd04ff14-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/sr-cd04ff14-bst.md/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Steed - S - Brilliant Gold Black</title>
-      <link>http://localhost:1313/products/sss-6c57fe8f-bgb.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/sss-6c57fe8f-bgb.md/</guid>
       <description></description>
     </item>
     <item>
@@ -162,17 +190,45 @@
       <description></description>
     </item>
     <item>
-      <title>Troya Horse - T - Natural Silver</title>
-      <link>http://localhost:1313/products/mth-99f2dd83-ns.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/mth-99f2dd83-ns.md/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Turn Head Horse - XJ - Natural Silver</title>
       <link>http://localhost:1313/products/wth-71841252-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/wth-71841252-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ukir Horse - XS - Burning Orange PK</title>
+      <link>http://localhost:1313/products/ush-2cd3c19d-bop.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ush-2cd3c19d-bop.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Unicorn Horse Combination - Natural Silver</title>
+      <link>http://localhost:1313/products/nmh-6bdd97dc-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/nmh-6bdd97dc-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Verduma - XJ - Black Silver TP</title>
+      <link>http://localhost:1313/products/vrd-alverdum-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vrd-alverdum-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Walking Full Horse - Silver ST</title>
+      <link>http://localhost:1313/products/whs-eb20501b-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/whs-eb20501b-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Walking Horse - J - Natural Black Silver TP</title>
+      <link>http://localhost:1313/products/nwh-a7ff7c9e-nbs.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/nwh-a7ff7c9e-nbs.md/</guid>
       <description></description>
     </item>
     <item>
@@ -190,10 +246,24 @@
       <description></description>
     </item>
     <item>
-      <title>Walking Horse - XJ - Natural Black Silver TP</title>
-      <link>http://localhost:1313/products/nwh-a7ff7c9e-nbs.md/</link>
+      <title>Walking Horse - SJ - Natural Silver</title>
+      <link>http://localhost:1313/products/wwh-8c990732-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/nwh-a7ff7c9e-nbs.md/</guid>
+      <guid>http://localhost:1313/products/wwh-8c990732-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Walking Horse - XJ - Black KL</title>
+      <link>http://localhost:1313/products/awh-38f5dfee-bk.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/awh-38f5dfee-bk.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Walking Horse - XJ - Black Silver TP</title>
+      <link>http://localhost:1313/products/awh-3666a662-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/awh-3666a662-bst.md/</guid>
       <description></description>
     </item>
     <item>
@@ -208,6 +278,27 @@
       <link>http://localhost:1313/products/w-2c51428d-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/w-2c51428d-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wooden Mustang - XJ - Natural Silver</title>
+      <link>http://localhost:1313/products/kml-3da336bd-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/kml-3da336bd-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wooden Mustang - XJ - Natural Silver</title>
+      <link>http://localhost:1313/products/kmm-ff1f3b08-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/kmm-ff1f3b08-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Woven Walking Horse - Black Silver TP</title>
+      <link>http://localhost:1313/products/awf-7a0768f2-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/awf-7a0768f2-bst.md/</guid>
       <description></description>
     </item>
   </channel>

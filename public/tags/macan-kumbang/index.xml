@@ -8,31 +8,38 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/macan-kumbang/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Pouncing Panther - M - Natural Black Silver TP</title>
-      <link>http://localhost:1313/products/ppm-2fbef9cd-bst.md/</link>
+      <title>Mini Pouncing Panther - Natural Black Silver TP</title>
+      <link>http://localhost:1313/products/mpp-3b359cdb-nbs.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/ppm-2fbef9cd-bst.md/</guid>
+      <guid>http://localhost:1313/products/mpp-3b359cdb-nbs.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Pouncing Panther - M - Natural Black Silver TP</title>
+      <title>Pouncing Panther - L - Natural Black Silver TP</title>
       <link>http://localhost:1313/products/ppw-877258ba-bst.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/ppw-877258ba-bst.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Pouncing Panther - M - Natural Silver Stainless - Wood Base</title>
+      <title>Pouncing Panther - L - Natural Gold Glossy</title>
+      <link>http://localhost:1313/products/pps-9f362f38-gg.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pps-9f362f38-gg.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pouncing Panther - L - Natural Silver Stainless</title>
       <link>http://localhost:1313/products/pps-d1388a01-nss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/pps-d1388a01-nss.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Pouncing Panther - S - Natural Black Silver TP - Wood Base</title>
-      <link>http://localhost:1313/products/mpp-3b359cdb-nbs.md/</link>
+      <title>Pouncing Panther - L - Silver ST</title>
+      <link>http://localhost:1313/products/pps-7bca853b-ss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/mpp-3b359cdb-nbs.md/</guid>
+      <guid>http://localhost:1313/products/pps-7bca853b-ss.md/</guid>
       <description></description>
     </item>
   </channel>

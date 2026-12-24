@@ -131,6 +131,8 @@ def get_tags(item_code):
     return [(r.get("tag") or "").strip() for r in rows if (r.get("tag") or "").strip()]
     
 def extract_collections(raw_tags):
+    # `col:<name>` is the ERP-to-Hugo collection protocol. The prefix is removed
+    # here; Hugo later receives each remaining name through `collection_list`.
     collections = []
     seen = set()
 
@@ -268,6 +270,7 @@ for it in items:
         "website_description": website_description,
         "cbm": as_float(it.get("cbm")),
         "publish_item": publish_item,
+        # Hugo maps this array to its `collections` taxonomy parameter.
         "collection_list": collections, 
         "tags": tags,
         "images": images,

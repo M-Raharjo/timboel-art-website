@@ -8,6 +8,34 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/large/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ball Pot - M - Black Flower</title>
+      <link>http://localhost:1313/products/bpl-tcball20-bf.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/bpl-tcball20-bf.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Big Sitting Dog - J - Natural Silver</title>
+      <link>http://localhost:1313/products/wbs-1e28f741-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wbs-1e28f741-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Biola Woman - T - Black Silver TP</title>
+      <link>http://localhost:1313/products/abw-96faf586-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/abw-96faf586-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Buddha Recycle - XT - Natural</title>
+      <link>http://localhost:1313/products/brn-e9c3b717-n.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/brn-e9c3b717-n.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Eagle Span - XJ - Natural Silver</title>
       <link>http://localhost:1313/products/elw-7ef921df-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -15,17 +43,101 @@
       <description></description>
     </item>
     <item>
-      <title>New Mustang - SJ - Silver ST</title>
-      <link>http://localhost:1313/products/nmh-12c746ed-ss.md/</link>
+      <title>Garuda - SJ - Natural Silver</title>
+      <link>http://localhost:1313/products/wgw-e72583b0-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/nmh-12c746ed-ss.md/</guid>
+      <guid>http://localhost:1313/products/wgw-e72583b0-ns.md/</guid>
       <description></description>
     </item>
     <item>
-      <title>Seagulls Bird - M - Black Silver TP</title>
-      <link>http://localhost:1313/products/sbs-61d76e9b-bst.md/</link>
+      <title>Jumping Bull Combine - Natural Black Silver TP</title>
+      <link>http://localhost:1313/products/jbc-a70e8d04-nbs.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/sbs-61d76e9b-bst.md/</guid>
+      <guid>http://localhost:1313/products/jbc-a70e8d04-nbs.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lifted Yoga - T - Black Silver TP</title>
+      <link>http://localhost:1313/products/aly-438b77b6-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/aly-438b77b6-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lonjong - L - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/vll-bce7e373-ras.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vll-bce7e373-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mushroom Buds - L - Natural</title>
+      <link>http://localhost:1313/products/mbl-58b6e3de-ap.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/mbl-58b6e3de-ap.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mustang Horse - SJ - Natural Silver</title>
+      <link>http://localhost:1313/products/nmh-fec415e5-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/nmh-fec415e5-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mustang Origin - SJ - Natural Silver Stainless</title>
+      <link>http://localhost:1313/products/sml-f12a8d87-nss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sml-f12a8d87-nss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pion - M - Cream To Brown Gradation</title>
+      <link>http://localhost:1313/products/vpl-ed720c85-ctb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vpl-ed720c85-ctb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pion - M - Leaves Line Blue</title>
+      <link>http://localhost:1313/products/vpl-649b3c29-llb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vpl-649b3c29-llb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pion - M - White Brown Puter</title>
+      <link>http://localhost:1313/products/vpl-69f6c111-wbp.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vpl-69f6c111-wbp.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Red Mushroom Kritik - M - Natural Finished</title>
+      <link>http://localhost:1313/products/mks-deea233a-ap.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/mks-deea233a-ap.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sea Horse - XT - Natural Silver</title>
+      <link>http://localhost:1313/products/shw-5c3a92af-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/shw-5c3a92af-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Standing Bear - J - Natural Silver</title>
+      <link>http://localhost:1313/products/wsb-4bbdcbf6-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wsb-4bbdcbf6-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Walking Horse - SJ - Natural Silver</title>
+      <link>http://localhost:1313/products/wwh-8c990732-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wwh-8c990732-ns.md/</guid>
       <description></description>
     </item>
     <item>
@@ -33,6 +145,13 @@
       <link>http://localhost:1313/products/wld-4a2d8bcb-ns.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/wld-4a2d8bcb-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wooden Mustang - XJ - Natural Silver</title>
+      <link>http://localhost:1313/products/kml-3da336bd-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/kml-3da336bd-ns.md/</guid>
       <description></description>
     </item>
   </channel>

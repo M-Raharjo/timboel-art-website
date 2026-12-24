@@ -8,10 +8,136 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/collections/abstract/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Life And Hope - SJ - Silver ST</title>
+      <title>Beautiful Woman - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/abw-28510b61-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/abw-28510b61-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Candrika - S - Black Silver TP</title>
+      <link>http://localhost:1313/products/c-4850f248-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/c-4850f248-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cubism Modeling Woman - J - Black Glossy RH</title>
+      <link>http://localhost:1313/products/lpm-fd8695a5-bgr.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/lpm-fd8695a5-bgr.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cubism Modeling Woman - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/mlp-a03a37a1-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/mlp-a03a37a1-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cubism Modeling Woman - J - Silver Poles</title>
+      <link>http://localhost:1313/products/mlp-bd6d3920-sp.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/mlp-bd6d3920-sp.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Dancing Woman Girandoise</title>
+      <link>http://localhost:1313/products/grd-alugrnds-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/grd-alugrnds-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Half Biola Woman - L - Black Silver TP</title>
+      <link>http://localhost:1313/products/ahb-a5dafbed-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ahb-a5dafbed-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kehidupan Dalam Lengkung - T - Silver ST</title>
+      <link>http://localhost:1313/products/kdl-fdcf003d-s.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/kdl-fdcf003d-s.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lady Lorek - L - Gold Champagne</title>
+      <link>http://localhost:1313/products/all-ldylorek-gc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/all-ldylorek-gc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Life And Hope - L - Silver ST</title>
       <link>http://localhost:1313/products/lah-9ea24aea-s.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/lah-9ea24aea-s.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Oscar Man - XJ - Black Silver TP</title>
+      <link>http://localhost:1313/products/aow-82c73ef4-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/aow-82c73ef4-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>resonance splash - XT - Black Gold Trotol</title>
+      <link>http://localhost:1313/products/ars-be05ec12-bgt.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ars-be05ec12-bgt.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rice Doll - J - Natural Black Silver TP</title>
+      <link>http://localhost:1313/products/wrd-6863e05b-nbs.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wrd-6863e05b-nbs.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Silent Grace - XJ - Bronze Brown</title>
+      <link>http://localhost:1313/products/sgp-plalsgrc-bb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sgp-plalsgrc-bb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Spirnes - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/spr-aluspirn-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/spr-aluspirn-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Thin Slice - S - Silver ST - Layered Form</title>
+      <link>http://localhost:1313/products/tss-stlslice-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/tss-stlslice-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Thinker Flat - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/atf-5eac46bd-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/atf-5eac46bd-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tiptoe - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/atm-4b2ed601-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/atm-4b2ed601-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Woman And Line Pieces - J - Natural Silver - Plate</title>
+      <link>http://localhost:1313/products/wal-f036c6c0-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wal-f036c6c0-ns.md/</guid>
       <description></description>
     </item>
   </channel>

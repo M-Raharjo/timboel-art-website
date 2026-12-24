@@ -3,6 +3,8 @@
 
 {{ $cardTitle := $page.LinkTitle }}
 
+{{/* Manual collection content may use its first Markdown H1 as the display
+     title while the taxonomy term still controls the URL and membership. */}}
 {{ with findRE `(?m)^#\s+.+$` $page.RawContent 1 }}
   {{ $heading := index . 0 }}
   {{ $heading = replaceRE `^#\s+` "" $heading }}

@@ -8,17 +8,38 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/haki/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Gorilla Giant Statue - XJ - Silver ST</title>
+      <link>http://localhost:1313/products/ggs-3aefe9db-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ggs-3aefe9db-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kehidupan Dalam Lengkung - T - Silver ST</title>
+      <link>http://localhost:1313/products/kdl-fdcf003d-s.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/kdl-fdcf003d-s.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lion Monumental Sculpture - XT - Silver ST</title>
+      <link>http://localhost:1313/products/lms-19e4b457-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/lms-19e4b457-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rice Doll - J - Natural Black Silver TP</title>
+      <link>http://localhost:1313/products/wrd-6863e05b-nbs.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wrd-6863e05b-nbs.md/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Stainless Bull - J - Silver ST</title>
       <link>http://localhost:1313/products/spb-7496140a-ss.md/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/products/spb-7496140a-ss.md/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Swim Swallow - XT - Black Silver TP</title>
-      <link>http://localhost:1313/products/ass-42acf482-bst.md/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/products/ass-42acf482-bst.md/</guid>
       <description></description>
     </item>
   </channel>

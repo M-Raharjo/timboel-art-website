@@ -78,6 +78,8 @@ jobs:
       #     --header-upload "Cache-Control: public, max-age=31536000, immutable" \
       #     --fast-list -P
 
+      # The content adapter reads this local asset. Production first refreshes it
+      # from ERP; a failed fetch keeps the checked-in JSON as an emergency fallback.
       - name: Fetch Product JSON if available
         run: |
           curl --fail \
@@ -95,6 +97,8 @@ jobs:
         env:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
           HUGO_ENVIRONMENT: production
+          # Value format: api_key:api_secret. Used only by resources.GetRemote.
+          HUGO_ERP_API_TOKEN: ${{ secrets.ERP_API_TOKEN }}
         run: |
           hugo \
             --ignoreCache \
