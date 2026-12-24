@@ -11,6 +11,8 @@ mentioned_product:
   - AI-F8FC00C5-BST
   - AD-A867F766-BST
 ---
+## Charming Companion
+
 Small in size, big in personality. These delightfully chubby birds bring warmth, joy, and a playful touch to shelves, consoles, and living spaces. A collection that effortlessly makes people smile.
 
 Every detail is thoughtfully designed to bring simple charm and make any space feel more alive.
