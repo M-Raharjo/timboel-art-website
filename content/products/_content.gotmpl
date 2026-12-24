@@ -26,43 +26,39 @@
   {{ $itemCode := trim (printf "%v" (or .item_code "")) " \n\r\t" }}
   {{ $slug := $itemCode | urlize }}
 
-  {{/* Main image detection */}}
-  {{ $main := "" }}
-  {{ range .images }}
-    {{ if and (reflect.IsMap .) (eq (lower (index . "role")) "main") }}
-      {{ $main = index . "url" }}
-    {{ end }}
-  {{ end }}
-
-  {{/*Detail image detection*/}}
+  {{/* Image placement follows the filename's purpose token, not the editable
+       role field. Example: Interior01 Gallery is gallery; Interior01 Detail is
+       detail; Interior01 Hero is ignored by these product-page sections. */}}
+  {{ $mainHero := "" }}
+  {{ $mainThumbnail := "" }}
+  {{ $mainFallback := "" }}
   {{ $detail := slice }}
+  {{ $gallery := slice }}
   {{ range .images }}
-  {{ if reflect.IsMap . }}
-    {{ $role := lower (printf "%v" (or (index . "role") "gallery")) }}
-    {{ if eq $role "detail" }}
-      {{ $u := or (index . "url") "" }}
-      {{ if ne $u "" }}
+    {{ if reflect.IsMap . }}
+      {{ $u := trim (or (index . "url") "") " \n\r\t" }}
+      {{ $source := lower (replace (printf "%v" (or (index . "file_name") $u)) " " "_") }}
+      {{ $isSudut := strings.Contains $source "sudut" }}
+      {{ if and $u $isSudut (not $mainFallback) }}
+        {{ $mainFallback = $u }}
+      {{ end }}
+      {{ if and $u $isSudut (strings.Contains $source "_hero") }}
+        {{ $mainHero = $u }}
+      {{ else if and $u $isSudut (strings.Contains $source "_thumbnail") }}
+        {{ $mainThumbnail = $u }}
+      {{ end }}
+      {{ $isInteriorOrExterior := or
+        (strings.Contains $source "interior")
+        (strings.Contains $source "exterior")
+      }}
+      {{ if and $u $isInteriorOrExterior (strings.Contains $source "_gallery") }}
+        {{ $gallery = $gallery | append $u }}
+      {{ else if and $u (not $isInteriorOrExterior) (strings.Contains $source "_detail") }}
         {{ $detail = $detail | append $u }}
       {{ end }}
     {{ end }}
   {{ end }}
-{{ end }}
-
-  {{/*gallery image detection*/}}
-  {{ $gallery := slice }}
-  {{ range .images }}
-  {{ if reflect.IsMap . }}
-    {{ $role := lower (printf "%v" (or (index . "role") "gallery")) }}
-    {{ if eq $role "gallery" }}
-      {{ $u := or (index . "url") "" }}
-      {{ if ne $u "" }}
-        {{ $gallery = $gallery | append $u }}
-      {{ end }}
-    {{ end }}
-  {{ end }}
-{{ end }}
-
-
+  {{ $main := or $mainHero (or $mainThumbnail (or $mainFallback .item_image)) }}
 
 {{/* `collections` is the taxonomy handoff. Hugo uses these JSON values to
      assign this virtual product page to one or more collection terms. */}}

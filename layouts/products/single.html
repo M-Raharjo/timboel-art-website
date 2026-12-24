@@ -90,18 +90,20 @@
         </a>
       {{ end }}
       </p>
+       <hr>
     {{ end }}
     </div>
+    
   </section>
 
-  <hr>
+ 
 
 
 
   {{ if $gallery }}
   <hr>
-  <h2>CGallery</h2>
-    <section class="grid">
+  <h2>Gallery</h2>
+    <section class="grid big-grid">
       {{ range $gallery }}
         <div>
             <a href="{{ . }}">
@@ -118,7 +120,7 @@
   <section aria-label="Related products">
     <h2>Related Products</h2>
 
-    <div class="grid">
+    <div class="grid big-grid">
       {{ range first 8 $relatedProducts }}
         {{ partial "product-card.html" . }}
       {{ end }}

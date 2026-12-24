@@ -1,0 +1,14 @@
+{{ $page := .page }}
+
+<article>
+  <a href="{{ $page.RelPermalink }}">
+    {{ with $page.Params.hero_image }}
+      <div class="product-image">
+        <img src="{{ . }}" alt="{{ $page.Title }}" loading="lazy">
+      </div>
+    {{ end }}
+    <h2>{{ $page.Title }}</h2>
+  </a>
+  {{ with $page.Params.short_description }}<p>{{ . }}</p>{{ end }}
+  {{ with .product_count }}<p>{{ . }} products</p>{{ end }}
+</article>

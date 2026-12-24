@@ -9,27 +9,36 @@
     <div class="content">{{ . }}</div>
   {{ end }}
 
-  {{ if .Pages }}
-    <hr>
+  {{/* A Benang Merah belongs here when at least one of its products has this
+       Collection term. This derives the hierarchy from product membership, so
+       Benang Merah does not need a separate Collection field in ERP. */}}
+  {{ $collectionProducts := where .Pages "Section" "products" }}
+  {{ $benangPages := where site.RegularPages "Section" "benang-merah" }}
+  {{ $matchCount := 0 }}
 
-    <section class="grid">
-      {{ range sort .Pages "Title" }}
+  <hr>
+  <section class="grid">
+    {{ range sort $benangPages "Title" }}
+      {{ $benangPage := . }}
+      {{ $matchingProducts := where
+        $collectionProducts
+        "Params.benang_merah"
+        "intersect"
+        (slice $benangPage.Params.erp_name)
+      }}
 
-        {{/* Products and editorial pages can share a collection taxonomy, but
-             they use different card layouts. */}}
-        {{ if eq .Section "products" }}
-          {{ partial "product-card.html" . }}
-        {{ else }}
-          {{ partial "article-card.html" . }}
-        {{ end }}
-
+      {{ if $matchingProducts }}
+        {{ $matchCount = add $matchCount 1 }}
+        {{ partial "benang-merah-card.html" (dict
+          "page" $benangPage
+          "product_count" (len $matchingProducts)
+        ) }}
       {{ end }}
-    </section>
+    {{ end }}
+  </section>
 
-  {{ else }}
-
-    <p>No content found. on taxonomy/collection page</p>
-
+  {{ if eq $matchCount 0 }}
+    <p>No published Benang Merah found for this Collection.</p>
   {{ end }}
 
 </main>
