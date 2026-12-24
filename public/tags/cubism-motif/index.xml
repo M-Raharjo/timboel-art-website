@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cubism Motif on Timboel</title>
+    <link>http://localhost:1313/tags/cubism-motif/</link>
+    <description>Recent content in Cubism Motif on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/tags/cubism-motif/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cubism Cheetah - XT - Black Silver TP</title>
+      <link>http://localhost:1313/products/cc-e14b9d62-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/cc-e14b9d62-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cubism Gorilla - XT - Black Silver TP</title>
+      <link>http://localhost:1313/products/gc-138c670b-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gc-138c670b-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cubism Walking Lion - XT - Black Silver TP</title>
+      <link>http://localhost:1313/products/wlc-a5348381-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wlc-a5348381-bst.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

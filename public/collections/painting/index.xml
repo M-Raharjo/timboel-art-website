@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Painting on Timboel</title>
+    <link>http://localhost:1313/collections/painting/</link>
+    <description>Recent content in Painting on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/collections/painting/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lonjong - L - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/vll-bce7e373-ras.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vll-bce7e373-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lonjong - M - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/vlm-741416cc-ras.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vlm-741416cc-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lonjong - S - Red Abstract SR CR</title>
+      <link>http://localhost:1313/products/vls-bac4631d-ras.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vls-bac4631d-ras.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Plain Pot - XJ - White Abstract SR CR</title>
+      <link>http://localhost:1313/products/gpp-2abd7cc0-was.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gpp-2abd7cc0-was.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sexy Flower - XT - White Tree CR</title>
+      <link>http://localhost:1313/products/gsf-76946204-wt.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gsf-76946204-wt.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

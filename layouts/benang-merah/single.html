@@ -1,0 +1,37 @@
+{{ define "main" }}
+  {{ $erpName := .Params.erp_name }}
+  {{ $products := where
+    (where site.RegularPages "Section" "products")
+    "Params.benang_merah"
+    "intersect"
+    (slice $erpName)
+  }}
+
+  <article>
+    <h1>{{ .Title }}</h1>
+
+    {{ with .Params.hero_image }}
+      <a href="{{ . }}" target="_blank" rel="noopener noreferrer">
+        <img src="{{ . }}" alt="{{ $.Title }}" loading="lazy">
+      </a>
+    {{ end }}
+
+    {{ with .Content }}
+      <div class="content">{{ . }}</div>
+    {{ end }}
+  </article>
+
+  {{ if $products }}
+    <hr>
+    <section aria-label="Products in this Benang Merah">
+      <h2>Products</h2>
+      <div class="grid">
+        {{ range sort $products "Title" }}
+          {{ partial "product-card.html" . }}
+        {{ end }}
+      </div>
+    </section>
+  {{ else }}
+    <p>No published products found in this Benang Merah.</p>
+  {{ end }}
+{{ end }}

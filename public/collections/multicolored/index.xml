@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Multicolored on Timboel</title>
+    <link>http://localhost:1313/collections/multicolored/</link>
+    <description>Recent content in Multicolored on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/collections/multicolored/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Avocado - L - White Cartoon CR</title>
+      <link>http://localhost:1313/products/a-f789cd1f-wc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/a-f789cd1f-wc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Destin Bottle - M - White Cartoon CR</title>
+      <link>http://localhost:1313/products/db-c1c5ed9b-wcc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/db-c1c5ed9b-wcc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Deswita - T - White Cartoon CR</title>
+      <link>http://localhost:1313/products/gd-ca46832f-wcf.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gd-ca46832f-wcf.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Malino - T - White Cartoon CR</title>
+      <link>http://localhost:1313/products/gmp-2ba879c1-wcc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gmp-2ba879c1-wcc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Swing Bottle - M - White Cartoon CR</title>
+      <link>http://localhost:1313/products/sb-a990e5db-wcc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sb-a990e5db-wcc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Venus - L - Benetton</title>
+      <link>http://localhost:1313/products/gv-13739c0a-b.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gv-13739c0a-b.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

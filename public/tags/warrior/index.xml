@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Warrior on Timboel</title>
+    <link>http://localhost:1313/tags/warrior/</link>
+    <description>Recent content in Warrior on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/tags/warrior/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Native American Spear Warrior - XJ - Natural Silver</title>
+      <link>http://localhost:1313/products/nas-95f77e29-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/nas-95f77e29-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Standing Chinese Warrior - XJ - Natural Silver</title>
+      <link>http://localhost:1313/products/cw-chnwr190-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/cw-chnwr190-ns.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

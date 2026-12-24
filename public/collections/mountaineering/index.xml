@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mountaineering on Timboel</title>
+    <link>http://localhost:1313/collections/mountaineering/</link>
+    <description>Recent content in Mountaineering on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/collections/mountaineering/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Climbing Figure - SJ - Natural Silver</title>
+      <link>http://localhost:1313/products/wcf-e619a99c-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/wcf-e619a99c-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Climbing Figure - XJ - Black Silver TP</title>
+      <link>http://localhost:1313/products/cfw-333e8d8a-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/cfw-333e8d8a-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Happy Climbing Man - XS - Black Silver TP</title>
+      <link>http://localhost:1313/products/hcm-65d37a2c-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/hcm-65d37a2c-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Happy Climbing Man - XS - Brilliant Gold Black</title>
+      <link>http://localhost:1313/products/hcm-5ca2ebaa-bgb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/hcm-5ca2ebaa-bgb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lowpoly Hang Climbing - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/alp-e27f3d59-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/alp-e27f3d59-bst.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

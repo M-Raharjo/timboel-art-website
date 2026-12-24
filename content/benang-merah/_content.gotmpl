@@ -1,0 +1,60 @@
+{{/* Fetch published Benang Merah records while Hugo builds. The API token is
+     supplied by CI and is never written into the generated site. */}}
+{{ $apiToken := os.Getenv "HUGO_ERP_API_TOKEN" }}
+
+{{ if not $apiToken }}
+  {{ warnf "Benang Merah adapter skipped: HUGO_ERP_API_TOKEN is not set" }}
+{{ else }}
+  {{ $fields := jsonify (slice
+    "name"
+    "judul_benang_merah"
+    "publish_website"
+    "hero_image"
+    "deskripsi_benang_merah"
+  ) }}
+  {{ $filters := jsonify (slice (slice "publish_website" "=" 1)) }}
+  {{ $query := querify
+    "fields" $fields
+    "filters" $filters
+    "order_by" "judul_benang_merah asc"
+    "limit_page_length" "1000"
+  }}
+  {{ $url := printf "https://kirun.pttimboel.com/api/resource/Benang%%20Merah?%s" $query }}
+  {{ $options := dict "headers" (dict "Authorization" (printf "token %s" $apiToken)) }}
+  {{ $request := try (resources.GetRemote $url $options) }}
+
+  {{ with $request.Err }}
+    {{ errorf "Benang Merah API request failed: %s" . }}
+  {{ else }}
+    {{ $payload := transform.Unmarshal $request.Value }}
+
+    {{ range $payload.data }}
+      {{ $erpName := trim (printf "%v" .name) " \n\r\t" }}
+      {{ $title := trim (or .judul_benang_merah $erpName) " \n\r\t" }}
+      {{ $description := trim (or .deskripsi_benang_merah "") " \n\r\t" }}
+      {{ $hero := trim (or .hero_image "") " \n\r\t" }}
+      {{ if and $hero (strings.HasPrefix $hero "/") }}
+        {{ $hero = printf "https://kirun.pttimboel.com%s" $hero }}
+      {{ end }}
+
+      {{ if $erpName }}
+        {{ $.AddPage (dict
+          "path"    ($erpName | urlize)
+          "title"   $title
+          "draft"   false
+          "kind"    "page"
+          "type"    "benang-merah"
+          "params"  (dict
+            "erp_name"          $erpName
+            "hero_image"        $hero
+            "short_description" $description
+          )
+          "content" (dict
+            "mediaType" "text/markdown"
+            "value"     $description
+          )
+        ) }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}

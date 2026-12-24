@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NaturalForms on Timboel</title>
+    <link>http://localhost:1313/collections/naturalforms/</link>
+    <description>Recent content in NaturalForms on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/collections/naturalforms/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Carving Round - XS - Copper Blue</title>
+      <link>http://localhost:1313/products/cr-78cac444-cb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/cr-78cac444-cb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Christmas Pine - Natural</title>
+      <link>http://localhost:1313/products/pnw-fb385321-nb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pnw-fb385321-nb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mushroom Buds - L - Natural</title>
+      <link>http://localhost:1313/products/mbl-58b6e3de-ap.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/mbl-58b6e3de-ap.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mushroom Buds - S - Natural</title>
+      <link>http://localhost:1313/products/mkw-481c440f-ap.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/mkw-481c440f-ap.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Red Mushroom Kritik - M - Natural Finished</title>
+      <link>http://localhost:1313/products/mks-deea233a-ap.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/mks-deea233a-ap.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Red Mushroom Kritik - XS - Natural</title>
+      <link>http://localhost:1313/products/rmk-de4cc7e7-ap.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/rmk-de4cc7e7-ap.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>resonance splash - XT - Black Gold Trotol</title>
+      <link>http://localhost:1313/products/ars-be05ec12-bgt.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ars-be05ec12-bgt.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Shroom Buddies - Natural</title>
+      <link>http://localhost:1313/products/sbs-c8f9c73c-ap.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sbs-c8f9c73c-ap.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Dancing on Timboel</title>
+    <link>http://localhost:1313/tags/dancing/</link>
+    <description>Recent content in Dancing on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/tags/dancing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Streched Out Line - J - Black Silver TP</title>
+      <link>http://localhost:1313/products/aso-5f7d2b1f-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/aso-5f7d2b1f-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Uplifted Gaze Eclipse - Silver ST</title>
+      <link>http://localhost:1313/products/ugr-ringaze1-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ugr-ringaze1-ss.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

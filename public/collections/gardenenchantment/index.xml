@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GardenEnchantment on Timboel</title>
+    <link>http://localhost:1313/collections/gardenenchantment/</link>
+    <description>Recent content in GardenEnchantment on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/collections/gardenenchantment/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Flaminggo Kojong - M - moderate pink</title>
+      <link>http://localhost:1313/products/fb-d3f3acd1-mp.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/fb-d3f3acd1-mp.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Flaminggo Plaque - T - moderate pink</title>
+      <link>http://localhost:1313/products/fb-64e72ae2-mp.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/fb-64e72ae2-mp.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Flaminggo Stick - S - moderate pink</title>
+      <link>http://localhost:1313/products/fb-d9be66da-mp.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/fb-d9be66da-mp.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sea Horse - T - Natural Silver</title>
+      <link>http://localhost:1313/products/shw-ef019b3a-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/shw-ef019b3a-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sea Horse - XT - Natural Silver</title>
+      <link>http://localhost:1313/products/shw-5c3a92af-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/shw-5c3a92af-ns.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Standing Chinese Warrior - XJ - Natural Silver</title>
+      <link>http://localhost:1313/products/cw-chnwr190-ns.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/cw-chnwr190-ns.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

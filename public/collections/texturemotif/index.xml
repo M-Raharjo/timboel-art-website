@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>TextureMotif on Timboel</title>
+    <link>http://localhost:1313/collections/texturemotif/</link>
+    <description>Recent content in TextureMotif on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/collections/texturemotif/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kasuari - T - New Copper Blue</title>
+      <link>http://localhost:1313/products/gk-f5b17611-ncb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gk-f5b17611-ncb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lupy Bottle - S - New Copper Blue</title>
+      <link>http://localhost:1313/products/lb-985e5b30-ncb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/lb-985e5b30-ncb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mickey - S - Rustic Black Brown</title>
+      <link>http://localhost:1313/products/mb-fe0916dc-rbb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/mb-fe0916dc-rbb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Oval Polos - S - New Copper Blue</title>
+      <link>http://localhost:1313/products/pop-7ce1ef49-ncb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pop-7ce1ef49-ncb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pion - XS - Rustic Black Brown</title>
+      <link>http://localhost:1313/products/vps-c0490f0d-rbb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/vps-c0490f0d-rbb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pot C - L - New Copper Blue</title>
+      <link>http://localhost:1313/products/pcp-8cd5e4f2-ncb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pcp-8cd5e4f2-ncb.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Swing Bottle - M - New Copper Blue</title>
+      <link>http://localhost:1313/products/sb-c788b3df-ncb.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sb-c788b3df-ncb.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

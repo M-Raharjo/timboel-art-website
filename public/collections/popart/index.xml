@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PopArt on Timboel</title>
+    <link>http://localhost:1313/collections/popart/</link>
+    <description>Recent content in PopArt on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/collections/popart/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Avocado - L - White Cartoon CR</title>
+      <link>http://localhost:1313/products/a-f789cd1f-wc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/a-f789cd1f-wc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cangklek - L - Benetton</title>
+      <link>http://localhost:1313/products/pcl-1cca1eb1-b.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pcl-1cca1eb1-b.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Destin Bottle - M - White Cartoon CR</title>
+      <link>http://localhost:1313/products/db-c1c5ed9b-wcc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/db-c1c5ed9b-wcc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Destin Bottle - S - White Cartoon CR</title>
+      <link>http://localhost:1313/products/db-5385c911-wcc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/db-5385c911-wcc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Deswita - T - White Cartoon CR</title>
+      <link>http://localhost:1313/products/gd-ca46832f-wcf.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gd-ca46832f-wcf.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Donat - L - White Cartoon CR</title>
+      <link>http://localhost:1313/products/gdp-21b5d7ed-wcc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gdp-21b5d7ed-wcc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Drum - M - White Cartoon CR</title>
+      <link>http://localhost:1313/products/gdp-95305ba5-wcc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gdp-95305ba5-wcc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Indian - L - White Cartoon CR</title>
+      <link>http://localhost:1313/products/gip-f2ad0ade-wcc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gip-f2ad0ade-wcc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Malino - T - White Cartoon CR</title>
+      <link>http://localhost:1313/products/gmp-2ba879c1-wcc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gmp-2ba879c1-wcc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Swing Bottle - M - White Cartoon CR</title>
+      <link>http://localhost:1313/products/sb-a990e5db-wcc.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/sb-a990e5db-wcc.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Venus - L - Benetton</title>
+      <link>http://localhost:1313/products/gv-13739c0a-b.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gv-13739c0a-b.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

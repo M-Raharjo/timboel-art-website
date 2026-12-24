@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Panther on Timboel</title>
+    <link>http://localhost:1313/tags/panther/</link>
+    <description>Recent content in Panther on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/tags/panther/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hunting Panther - T - Silver ST</title>
+      <link>http://localhost:1313/products/shp-3e78385c-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/shp-3e78385c-ss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mini Pouncing Panther - Natural Black Silver TP</title>
+      <link>http://localhost:1313/products/mpp-3b359cdb-nbs.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/mpp-3b359cdb-nbs.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pouncing Panther - L - Natural Black Silver TP</title>
+      <link>http://localhost:1313/products/ppw-877258ba-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/ppw-877258ba-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pouncing Panther - L - Natural Gold Glossy</title>
+      <link>http://localhost:1313/products/pps-9f362f38-gg.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pps-9f362f38-gg.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pouncing Panther - L - Natural Silver Stainless</title>
+      <link>http://localhost:1313/products/pps-d1388a01-nss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pps-d1388a01-nss.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pouncing Panther - L - Silver ST</title>
+      <link>http://localhost:1313/products/pps-7bca853b-ss.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/pps-7bca853b-ss.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

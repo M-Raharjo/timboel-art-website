@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mixed Colour on Timboel</title>
+    <link>http://localhost:1313/tags/mixed-colour/</link>
+    <description>Recent content in Mixed Colour on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/tags/mixed-colour/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Plain Pot - XJ - White Abstract SR CR</title>
+      <link>http://localhost:1313/products/gpp-2abd7cc0-was.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/gpp-2abd7cc0-was.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Walking Horse - J - Natural Black Silver TP</title>
+      <link>http://localhost:1313/products/nwh-a7ff7c9e-nbs.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/nwh-a7ff7c9e-nbs.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

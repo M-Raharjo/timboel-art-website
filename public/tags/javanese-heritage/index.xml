@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Javanese Heritage on Timboel</title>
+    <link>http://localhost:1313/tags/javanese-heritage/</link>
+    <description>Recent content in Javanese Heritage on Timboel</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/tags/javanese-heritage/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Candrika - S - Black Silver TP</title>
+      <link>http://localhost:1313/products/c-4850f248-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/c-4850f248-bst.md/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Larasmaya - M - Black Silver TP</title>
+      <link>http://localhost:1313/products/l-e0049018-bst.md/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/products/l-e0049018-bst.md/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
