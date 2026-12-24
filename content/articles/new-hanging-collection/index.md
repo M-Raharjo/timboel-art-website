@@ -2,6 +2,7 @@
 slug: hanging-collection-2026
 draft: false
 date: 2026-07-08
+main_image: /uploads/foto-1-kolom-blog-1.png
 mentioned_product:
   - HC-25313540-SS
   - ER-819A3FC5-N
@@ -15,8 +16,6 @@ mentioned_product:
 # Our Latest Collection is here.
 
 Designed to explore new ways of experiencing sculpture, this collection features hanging, geometric, and figurative designs that bring movement, character and artistic presence into a space.
-
-![](/uploads/foto-1-kolom-blog-1.png)
 
 # Hanging Collection
 

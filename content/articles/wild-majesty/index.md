@@ -2,15 +2,14 @@
 slug: wild-majesty
 draft: false
 date: 2026-09-26
+main_image: /uploads/wild-majesty-herojpg.jpeg
 mentioned_product:
   - SC-A8EA83F4-NBS
   - LMH-2ABE9C09-SS
   - PSB-WDBNSTAG-NBS
   - WW-C17B1821-BST
 ---
-# Sculptures Inspired by the Wild
-
-![](/uploads/wild-majesty-herojpg.jpeg)
+## Sculptures Inspired by the Wild
 
 We present **Wild Majesty**, a collection inspired by the beauty of wildlife free, captivating, yet full of challenges. Beyond the wilderness lies a unique beauty in the strength, tranquility, and character of every creature that inhabits it. It is this contrast that we bring to life through our sculptural works.
 

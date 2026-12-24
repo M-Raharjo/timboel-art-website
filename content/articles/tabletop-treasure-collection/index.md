@@ -2,6 +2,7 @@
 slug: tabletop-treasure-collection
 draft: false
 date: 2026-08-25
+main_image: /uploads/whatsapp-image-2026-08-29-at-081716.jpeg
 mentioned_product:
   - LKS-C1E5EDF5-DS
   - LAH-8BEF8EEE-DS
@@ -14,8 +15,6 @@ mentioned_product:
   - SSS-01973879-BST
 ---
 ## Artful Accents, Crafted for Curated Interiors
-
-![](/uploads/whatsapp-image-2026-08-29-at-081716.jpeg)
 
 Great art does not always need to be large.
 
