@@ -1,6 +1,6 @@
 ---
 slug: wall-statements
-draft: true
+draft: false
 date: 2026-12-28
 main_image: /uploads/benang-merah-wall-statement.jpeg
 mentioned_product:
