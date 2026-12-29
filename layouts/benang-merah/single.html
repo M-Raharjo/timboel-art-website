@@ -20,7 +20,6 @@
       <div class="content">{{ . }}</div>
     {{ end }}
   </article>
-
 {{ if $products }}
   <hr>
   <section aria-label="Products in this Benang Merah">
@@ -40,8 +39,29 @@
           </div>
         </section>
       {{ end }}
-
     {{ end }}
+
+    {{/* Products without collections */}}
+    {{ $uncollected := slice }}
+
+    {{ range $products }}
+      {{ if not .Params.collections }}
+        {{ $uncollected = $uncollected | append . }}
+      {{ end }}
+    {{ end }}
+
+    {{ if $uncollected }}
+      <section class="product-collection">
+        <h3>Other Products</h3>
+
+        <div class="grid">
+          {{ range sort $uncollected "Title" }}
+            {{ partial "product-card.html" . }}
+          {{ end }}
+        </div>
+      </section>
+    {{ end }}
+
   </section>
 {{ else }}
   <p>No published products found in this Benang Merah.</p>
