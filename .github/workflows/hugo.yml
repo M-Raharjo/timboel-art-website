@@ -98,7 +98,8 @@ jobs:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
           HUGO_ENVIRONMENT: production
           # Value format: api_key:api_secret. Used only by resources.GetRemote.
-          HUGO_ERP_API_TOKEN: ${{ secrets.ERP_API_TOKEN }}
+          HUGO_ERP_API_KEY: ${{ secrets.ERP_API_KEY }}
+          HUGO_ERP_API_SECRET: ${{ secrets.ERP_API_SECRET }}
         run: |
           hugo \
             --ignoreCache \

@@ -1,6 +1,12 @@
 {{/* Fetch published Benang Merah records while Hugo builds. The API token is
      supplied by CI and is never written into the generated site. */}}
-{{ $apiToken := os.Getenv "HUGO_ERP_API_TOKEN" }}
+{{ $apiKey := os.Getenv "HUGO_ERP_API_KEY" }}
+{{ $apiSecret := os.Getenv "HUGO_ERP_API_SECRET" }}
+{{ $apiToken := "" }}
+
+{{ if and $apiKey $apiSecret }}
+  {{ $apiToken = printf "%s:%s" $apiKey $apiSecret }}
+{{ end }}
 
 {{ if not $apiToken }}
   {{ warnf "Benang Merah adapter skipped: HUGO_ERP_API_TOKEN is not set" }}
