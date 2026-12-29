@@ -26,18 +26,22 @@
   <section aria-label="Products in this Benang Merah">
     <h2>Products</h2>
 
-    {{ range $products.GroupByParam "collection" "asc" }}
-      <section class="product-collection">
-        <h3>{{ .Key }}</h3>
+    {{ range site.Taxonomies.collections.Alphabetical }}
+      {{ $collectionProducts := intersect $products .Pages }}
 
-        <div class="grid">
-          {{ range .Pages.ByTitle }}
-            {{ partial "product-card.html" . }}
-          {{ end }}
-        </div>
-      </section>
+      {{ if $collectionProducts }}
+        <section class="product-collection">
+          <h3>{{ .Page.Title }}</h3>
+
+          <div class="grid">
+            {{ range sort $collectionProducts "Title" }}
+              {{ partial "product-card.html" . }}
+            {{ end }}
+          </div>
+        </section>
+      {{ end }}
+
     {{ end }}
-
   </section>
 {{ else }}
   <p>No published products found in this Benang Merah.</p>
