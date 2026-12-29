@@ -1,15 +1,26 @@
-    <div>
-      <a href="{{ .RelPermalink }}">
-        <div class="product-image">
-          <img
-            src="{{ .Params.main_image }}"
-            alt="{{ .LinkTitle }}"
-            loading="lazy"
-            {{/* If the role-based main image fails, try ERP Item.image once. */}}
-            onerror="this.onerror=null;this.src='{{ .Params.thumbnail }}';"
-          >
-        </div>
+{{ $product := .product }}
 
-        <h3 style="text-align:center;">{{ .Title }}</h3>
-      </a>
+<div>
+  <a href="{{ $product.RelPermalink }}">
+    <div class="product-image">
+      <img
+        src="{{ $product.Params.main_image }}"
+        alt="{{ $product.LinkTitle }}"
+        loading="lazy"
+        onerror="this.onerror=null;this.src='{{ $product.Params.thumbnail }}';"
+      >
     </div>
+
+    <h3 style="text-align:center;">
+      {{ $product.Title }}
+    </h3>
+
+    {{ if .showCollection }}
+      {{ with $product.Params.collections }}
+        <div class="product-collection">
+          {{ delimit . " · " }}
+        </div>
+      {{ end }}
+    {{ end }}
+  </a>
+</div>
