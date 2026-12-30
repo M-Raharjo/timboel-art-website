@@ -1,15 +1,22 @@
 {{ $page := .page }}
 {{ $cover := .cover }}
+{{ $showContent := not $page.Params.content_draft }}
 
-{{ $cardTitle := $page.LinkTitle }}
+{{ $cardTitle := or $page.LinkTitle $page.Data.Term }}
+{{ if $page.Params.content_draft }}
+  {{ $cardTitle = $page.Data.Term }}
+{{ end }}
 
 {{/* Manual collection content may use its first Markdown H1 as the display
-     title while the taxonomy term still controls the URL and membership. */}}
-{{ with findRE `(?m)^#\s+.+$` $page.RawContent 1 }}
-  {{ $heading := index . 0 }}
-  {{ $heading = replaceRE `^#\s+` "" $heading }}
-  {{ $heading = replaceRE `\s+#*\s*$` "" $heading }}
-  {{ $cardTitle = $heading }}
+     title while the taxonomy term still controls the URL and membership.
+     Draft content is ignored so the card falls back to defaults. */}}
+{{ if $showContent }}
+  {{ with findRE `(?m)^#\s+.+$` $page.RawContent 1 }}
+    {{ $heading := index . 0 }}
+    {{ $heading = replaceRE `^#\s+` "" $heading }}
+    {{ $heading = replaceRE `\s+#*\s*$` "" $heading }}
+    {{ $cardTitle = $heading }}
+  {{ end }}
 {{ end }}
 
 <a href="{{ $page.RelPermalink }}">
@@ -20,8 +27,12 @@
       loading="lazy"
     >
 
-    {{ with $page.Summary }}
-      {{ . }}
+    {{ $description := "" }}
+    {{ if $showContent }}
+      {{ $description = strings.TrimSpace (replaceRE `(?m)^#\s+.+$` "" $page.RawContent) }}
+    {{ end }}
+    {{ with $description }}
+      {{ $page.Summary }}
     {{ else }}
       <h1>{{ $cardTitle }}</h1>
       this is collection card

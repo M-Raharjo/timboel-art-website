@@ -3,10 +3,23 @@
 
   {{/* This is one term page: /collections/<term>/. `.Pages` is populated by
        Hugo from every page whose `collections` parameter contains this term. */}}
-  <h1 style="text-align:center; padding:0 2rem;">{{ .Title }}</h1>
-<div class="content">{{ . }}</div>
-  {{ with .Content }}
-    <div class="content">{{ . }}</div>
+  {{ $pageTitle := .Title }}
+  {{ if .Params.content_draft }}
+    {{ $pageTitle = .Data.Term }}
+  {{ else if not $pageTitle }}
+    {{ with findRE `(?m)^#\s+.+$` .RawContent 1 }}
+      {{ $pageTitle = replaceRE `\s+#*\s*$` "" (replaceRE `^#\s+` "" (index . 0)) }}
+    {{ end }}
+    {{ if not $pageTitle }}
+      {{ $pageTitle = .Data.Term }}
+    {{ end }}
+  {{ end }}
+  <h1 style="text-align:center; padding:0 2rem;">{{ $pageTitle }}</h1>
+  {{ if not .Params.content_draft }}
+    {{ $description := strings.TrimSpace (replaceRE `(?m)^#\s+.+$` "" .RawContent) }}
+    {{ with $description }}
+      <div class="content">{{ $.Content }}</div>
+    {{ end }}
   {{ end }}
 
   {{/* A Benang Merah belongs here when at least one of its products has this

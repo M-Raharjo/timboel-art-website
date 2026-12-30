@@ -27,7 +27,7 @@ content:
       primary: slug
       fields:
         - slug
-        - draft
+        - content_draft
         - date
         - main_image
       sort:
@@ -45,8 +45,8 @@ content:
           regex: "^[a-z0-9-]+$"
           message: "Use lowercase letters, numbers, and hyphens only."
 
-      - name: draft
-        label: Draft
+      - name: content_draft
+        label: Draft Content
         type: boolean
         required: false
         default: true

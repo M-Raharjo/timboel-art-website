@@ -49,11 +49,10 @@ def render_stub(term: str, slug: str, today: str) -> str:
         "---\n"
         f"slug: {json.dumps(slug)}\n"
         "draft: false\n"
+        "content_draft: true\n"
         f"date: {today}\n"
         "---\n"
         f"# {term}\n"
-        "\n"
-        "Add the collection description here.\n"
     )
 
 

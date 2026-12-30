@@ -18,15 +18,18 @@
       {{ $cover := "" }}
 
       {{/* A collection bundle may set main_image in
-           content/collections/<term>/_index.md to control its card cover. */}}
-      {{ with $p.Params.main_image }}
-        {{ $cover = . }}
+           content/collections/<term>/_index.md to control its card cover.
+           Draft content falls back to the first product image. */}}
+      {{ if not $p.Params.content_draft }}
+        {{ with $p.Params.main_image }}
+          {{ $cover = . }}
+        {{ end }}
       {{ end }}
 
       {{/* Without a manual cover, find products assigned to this exact term and
            use the first available product image. */}}
       {{ if not $cover }}
-        {{ $term := $p.Title }}
+        {{ $term := $p.Data.Term }}
         {{ $pages := where site.RegularPages "Params.collections" "intersect" (slice $term) }}
         {{ $sorted := sort $pages "Weight" "Title" }}
 
