@@ -1,8 +1,8 @@
 ---
-slug: "gradientcolour"
+slug: "stainless-sculpture"
 draft: false
 date: 2026-12-30
 ---
-# GradientColour
+# Stainless Sculpture
 
 Add the collection description here.

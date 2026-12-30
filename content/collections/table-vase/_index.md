@@ -1,8 +1,8 @@
 ---
-slug: "gardenenchantment"
+slug: "table-vase"
 draft: false
 date: 2026-12-30
 ---
-# GardenEnchantment
+# Table Vase
 
 Add the collection description here.
