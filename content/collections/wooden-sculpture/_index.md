@@ -1,8 +1,8 @@
 ---
-slug: "paintingmotif"
+slug: "wooden-sculpture"
 draft: false
 date: 2026-12-30
 ---
-# PaintingMotif
+# Wooden Sculpture
 
 Add the collection description here.
