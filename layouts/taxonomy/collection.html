@@ -4,7 +4,7 @@
   {{/* This is one term page: /collections/<term>/. `.Pages` is populated by
        Hugo from every page whose `collections` parameter contains this term. */}}
   <h1 style="text-align:center; padding:0 2rem;">{{ .Title }}</h1>
-
+<div class="content">{{ . }}</div>
   {{ with .Content }}
     <div class="content">{{ . }}</div>
   {{ end }}
