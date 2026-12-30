@@ -120,7 +120,7 @@
   <section aria-label="Related products">
     <h2>Related Products</h2>
 
-    <div class="grid big-grid">
+    <div class="grid">
       {{ range first 8 $relatedProducts }}
         {{ partial "product-card.html" . }}
       {{ end }}

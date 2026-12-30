@@ -11,7 +11,7 @@
 
   {{ if .Sections }}
 
-    <section class="grid">
+    <section class="grid big-grid">
       {{ range sort .Sections "Weight" "Title" }}
         {{ partial "article-card.html" . }}
       {{ end }}
@@ -21,7 +21,7 @@
 
     {{ $p := .Paginate (sort .RegularPages "Params.date_added" "Title") 16 }}
 
-    <section class="grid">
+    <section class="{{ if eq .Section "articles" }}grid big-grid{{ else }}grid{{ end }}">
       {{ range $p.Pages }}
         {{ if eq .Section "products" }}
           {{ partial "product-card.html" . }}

@@ -5,7 +5,7 @@
     <div class="content">{{ . }}</div>
   {{ end }}
 
-  <section class="grid">
+  <section class="grid big-grid">
     {{ range .Pages.ByTitle }}
       {{ partial "benang-merah-card.html" (dict "page" .) }}
     {{ else }}
