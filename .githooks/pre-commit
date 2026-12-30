@@ -2,10 +2,21 @@
 set -euo pipefail
 
 root="$(git rev-parse --show-toplevel)"
+data_file="$root/assets/data/website-products.json"
+tmp="$(mktemp)"
 
-if ! git diff --cached --name-only -- \
-  assets/data/website-products.json \
-  data/website-products.json | grep -q .; then
+if curl --fail --location --silent --show-error \
+  --retry 3 \
+  --retry-all-errors \
+  --connect-timeout 20 \
+  --max-time 120 \
+  -o "$tmp" \
+  "https://kirun.pttimboel.com/files/website-products.json"; then
+  mv "$tmp" "$data_file"
+  git add -- "$data_file"
+else
+  rm -f "$tmp"
+  echo "WARN: could not fetch latest website-products.json; skipping collection sync." >&2
   exit 0
 fi
 
